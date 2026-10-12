@@ -1,5 +1,5 @@
 // auto-generated: "lalrpop 0.20.0"
-// sha3: 6bd07c642019dff20430e1e6df0583bc4f3b99d8782cbab26d62325065a28a72
+// sha3: cd00139a1c20274b97b78829e868af7b24911ce2f8a3ebe026817484266ad544
 use lalrpop_util::ParseError;
 use crate::DictionaryError;
 use crate::ProgramInformation;
@@ -48,18 +48,19 @@ mod __parse__Program {
         Variant12(core::option::Option<SpannedNode<(i64, i64)>>),
         Variant13(SpannedNode<u64>),
         Variant14(core::option::Option<SpannedNode<u64>>),
-        Variant15(Definition),
-        Variant16(DefinitionFaction),
-        Variant17(core::option::Option<DefinitionVariable>),
-        Variant18(Vec<DefinitionVariable>),
-        Variant19(String),
+        Variant15(String),
+        Variant16(Definition),
+        Variant17(DefinitionFaction),
+        Variant18(core::option::Option<DefinitionVariable>),
+        Variant19(Vec<DefinitionVariable>),
         Variant20(i64),
         Variant21(Program),
-        Variant22(SpannedNode<DefinitionFaction>),
-        Variant23(SpannedNode<Vec<DefinitionVariable>>),
-        Variant24(SpannedNode<String>),
-        Variant25(SpannedNode<Vec<CardEntry>>),
-        Variant26(Vec<CardEntry>),
+        Variant22(SpannedNode<String>),
+        Variant23(SpannedNode<DefinitionFaction>),
+        Variant24(SpannedNode<Vec<DefinitionVariable>>),
+        Variant25(SpannedNode<&'input str>),
+        Variant26(SpannedNode<Vec<CardEntry>>),
+        Variant27(Vec<CardEntry>),
     }
     const __ACTION: &[i8] = &[
         // State 0
@@ -73,29 +74,29 @@ mod __parse__Program {
         // State 4
         0, 0, 0, 0, 0, 0, 0, 0, -69, 0, 0, 0, 0, 29, 0, 0, 0, 0, 0, 0, 0,
         // State 5
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 41, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 41, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 6
-        0, 0, 0, 0, 0, 0, 0, 0, -63, 0, 0, 41, 0, 29, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, -63, 0, 0, 46, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 7
-        0, 0, 0, 0, 0, 0, 0, 0, -65, 0, 0, 41, 0, 29, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, -65, 0, 0, 46, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 8
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 41, 0, 29, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 41, 0, 0, 0, 29, 0, 0, 0, 0, 0, 0, 0,
         // State 9
-        0, 0, -24, 0, 0, 0, 0, 0, -24, 0, 0, 0, 0, 0, 54, 0, 0, 0, 55, 0, 0,
+        0, 0, -24, 0, 0, 0, 0, 0, -24, 0, 0, 0, 0, 0, 56, 0, 0, 0, 57, 0, 0,
         // State 10
-        0, 0, -23, 0, 0, 0, 0, 0, -23, 0, 0, 0, 0, 0, 54, 0, 0, 0, 0, 0, 0,
+        0, 0, -23, 0, 0, 0, 0, 0, -23, 0, 0, 0, 0, 0, 56, 0, 0, 0, 0, 0, 0,
         // State 11
-        0, 0, 0, 15, 0, 0, 0, 0, 0, 0, 0, 41, 0, 29, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 15, 0, 0, 0, 0, 0, 0, 0, 46, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 12
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 41, 0, 29, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 46, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 13
-        0, 0, 0, 0, 0, 0, 0, 0, -63, 0, 0, 41, 0, 29, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, -63, 0, 0, 46, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 14
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 41, 0, 29, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 46, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 15
-        0, 68, 0, 0, 0, 0, 0, 0, 0, 0, 0, 41, 0, 29, 0, 0, 0, 0, 0, 0, 0,
+        0, 69, 0, 0, 0, 0, 0, 0, 0, 0, 0, 46, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 16
-        0, 0, 0, 0, 0, 0, 0, 0, -63, 0, 0, 41, 0, 29, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, -63, 0, 0, 46, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 17
         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -54, 0, 0, 0, 0, -54,
         // State 18
@@ -107,19 +108,19 @@ mod __parse__Program {
         // State 21
         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -14, 0, 0, 0, 0, -14,
         // State 22
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -38, 0, 0, 0, 0, -38,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -40, 0, 0, 0, 0, -40,
         // State 23
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -37, 0, 0, 0, 0, -37,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -39, 0, 0, 0, 0, -39,
         // State 24
         0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 25
         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -15, 0, 0, 0, 0, -15,
         // State 26
-        0, -57, -57, -57, -57, 0, 0, -57, -57, 0, 0, -57, 0, -57, -57, 0, 0, 0, -57, 0, 0,
+        0, 0, -57, 0, -57, 0, 0, -57, -57, 0, 0, 0, 0, 0, -57, 0, 0, 0, -57, 0, 0,
         // State 27
         0, 0, 0, 0, 0, 0, 0, 30, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 28
-        0, -45, -45, -45, -45, 0, 0, -45, -45, 0, 0, -45, 0, -45, -45, 0, 0, 0, -45, 0, 0,
+        0, 0, -47, 0, -47, 0, 0, -47, -47, 0, 0, 0, 0, 0, -47, 0, 0, 0, -47, 0, 0,
         // State 29
         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 34, 0, 0, 0,
         // State 30
@@ -135,90 +136,92 @@ mod __parse__Program {
         // State 35
         0, 0, 0, 0, 0, 0, 0, 0, -9, 0, 0, 0, 0, -9, 0, 0, 0, 0, 0, 0, 0,
         // State 36
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -43, 0, 0, 0, 0, -43,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -45, 0, 0, 0, 0, -45,
         // State 37
         0, 0, 0, 0, 0, 0, 0, 0, -10, 0, 0, 0, 0, -10, 0, 0, 0, 0, 0, 0, 0,
         // State 38
-        0, 0, -58, 0, 0, 0, 0, 0, -58, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, -42, 0, 0, 0, 0, 0, -42, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 39
-        0, 0, -40, 0, 0, 0, 0, 0, -40, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, -59, 0, 0, 0, 0, 0, -59, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 40
-        0, -46, -46, -46, 0, 0, 0, 0, -46, 0, 0, -46, 0, -46, -46, 0, 0, 0, -46, 0, 0,
+        0, 0, -61, 0, 0, 0, 0, 0, -61, 0, 0, 0, 0, 0, -61, 0, 0, 0, -61, 0, 0,
         // State 41
-        0, 0, 49, 0, 0, 0, 0, 0, -62, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 48, 0, 0, 0, 0, 0, -62, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 42
-        0, -47, -47, 0, 0, 0, 0, 0, -47, 0, 0, -47, 0, -47, -47, 0, 0, 0, -47, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, -58, 0, 0, 0, -58, 0, 0, 0, 0, 0, 0, 0,
         // State 43
-        0, 0, -59, 0, 0, 0, 0, 0, -59, 0, 0, -59, 0, -59, -59, 0, 0, 0, -59, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 52, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 44
-        0, -48, -48, 0, 0, 0, 0, 0, -48, 0, 0, -48, 0, -48, -48, 0, 0, 0, -48, 0, 0,
-        // State 45
-        0, 0, 0, 0, 0, 0, 0, 0, 50, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        // State 46
         0, 0, 0, 0, 0, 0, 0, 0, -60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        // State 45
+        0, -48, 0, -48, 0, 0, 0, 0, 0, -48, 0, 0, 0, -48, 0, 0, 0, 0, 0, 0, 0,
+        // State 46
+        0, 0, 53, 0, 0, 0, 0, 0, -64, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 47
-        0, 0, 51, 0, 0, 0, 0, 0, -64, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 48
-        0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, -4, 0, -4, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, -53, 0, 0, 0, 0, 0, -53, 0, 0, 0, 0, 0, -53, 0, 0, 0, -53, 0, 0,
         // State 49
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 56, 0, 0, 0, 0,
+        0, 0, -37, 0, 0, 0, 0, 0, -37, 0, 0, 0, 0, 0, -37, 0, 0, 0, -37, 0, 0,
         // State 50
-        0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, -5, 0, -5, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, -36, 0, 0, 0, 0, 0, -36, 0, 0, 0, 0, 0, -36, 0, 0, 0, -36, 0, 0,
         // State 51
-        0, 0, -22, 0, 0, 0, 0, 0, -22, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 58, 0, 0, 0, 0,
         // State 52
-        0, 0, -33, 0, 0, 0, 0, 0, -33, 0, 0, 0, 0, 0, -33, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, -5, 0, 0, -5, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 53
-        12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, -22, 0, 0, 0, 0, 0, -22, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 54
-        13, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, -33, 0, 0, 0, 0, 0, -33, 0, 0, 0, 0, 0, -33, 0, 0, 0, 0, 0, 0,
         // State 55
-        0, 0, 0, 0, 0, 0, 0, 14, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 56
-        0, 0, -21, 0, 0, 0, 0, 0, -21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        13, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 57
-        0, -49, 0, -49, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 14, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 58
-        0, 63, 0, 16, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, -21, 0, 0, 0, 0, 0, -21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 59
-        0, -50, 0, -50, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, -49, 0, -49, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 60
-        0, 65, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 64, 0, 16, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 61
-        0, 0, 0, 0, 0, 0, 0, 0, 66, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 66, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 62
-        0, 0, -27, 0, 0, 0, 0, 0, -27, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 67, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 63
-        0, 69, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, -27, 0, 0, 0, 0, 0, -27, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 64
-        0, 0, -53, 0, 0, 0, 0, 0, -53, 0, 0, 0, 0, 0, -53, 0, 0, 0, 0, 0, 0,
+        0, 70, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 65
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 70, 0,
+        0, 0, -52, 0, 0, 0, 0, 0, -52, 0, 0, 0, 0, 0, -52, 0, 0, 0, 0, 0, 0,
         // State 66
-        0, 71, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 71, 0,
         // State 67
-        0, 0, -28, 0, 0, 0, 0, 0, -28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 72, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 68
-        0, 0, -29, 0, 0, 0, 0, 0, -29, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, -28, 0, 0, 0, 0, 0, -28, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 69
-        0, 0, 0, 0, 0, 0, 0, 17, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, -29, 0, 0, 0, 0, 0, -29, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 70
-        0, 0, -30, 0, 0, 0, 0, 0, -30, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 17, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 71
-        0, 0, 0, 0, 0, 0, 0, 0, 73, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, -30, 0, 0, 0, 0, 0, -30, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 72
         0, 0, 0, 0, 0, 0, 0, 0, 74, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         // State 73
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -39, 0, 0, 0, 0, -39,
+        0, 0, 0, 0, 0, 0, 0, 0, 75, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        // State 74
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -41, 0, 0, 0, 0, -41,
     ];
     fn __action(state: i8, integer: usize) -> i8 {
         __ACTION[(state as usize) * 21 + integer]
     }
     const __EOF_ACTION: &[i8] = &[
         // State 0
-        -51,
+        -50,
         // State 1
-        -52,
+        -51,
         // State 2
         0,
         // State 3
@@ -260,9 +263,9 @@ mod __parse__Program {
         // State 21
         -14,
         // State 22
-        -38,
+        -40,
         // State 23
-        -37,
+        -39,
         // State 24
         0,
         // State 25
@@ -288,7 +291,7 @@ mod __parse__Program {
         // State 35
         0,
         // State 36
-        -43,
+        -45,
         // State 37
         0,
         // State 38
@@ -362,7 +365,9 @@ mod __parse__Program {
         // State 72
         0,
         // State 73
-        -39,
+        0,
+        // State 74
+        -41,
     ];
     fn __goto(state: i8, nt: usize) -> i8 {
         match nt {
@@ -370,62 +375,60 @@ mod __parse__Program {
             5 => 4,
             8 => 1,
             13 => match state {
-                7 => 47,
+                7 => 46,
                 _ => 41,
             },
             15 => match state {
-                10 => 56,
-                _ => 51,
+                10 => 58,
+                _ => 53,
             },
             17 => 10,
-            20 => 17,
-            21 => 18,
-            22 => match state {
+            19 => 48,
+            21 => 17,
+            22 => 18,
+            23 => match state {
                 4 => 34,
                 _ => 30,
             },
-            24 => 19,
-            26 => 26,
-            27 => match state {
-                5 => 38,
-                11 | 14..=15 => 57,
+            25 => 19,
+            27 => 26,
+            28 => match state {
+                11 | 14..=15 => 59,
+                12 => 61,
                 _ => 42,
             },
-            28 => match state {
-                12 => 60,
-                _ => 43,
-            },
             29 => match state {
-                14 => 63,
-                15 => 66,
-                _ => 58,
+                14 => 64,
+                15 => 67,
+                _ => 60,
             },
             30 => 20,
-            31 => 52,
-            32 => match state {
+            31 => 54,
+            32 => 9,
+            33 => match state {
                 1 => 25,
                 _ => 21,
             },
-            33 => 22,
-            34 => 23,
-            35 => match state {
-                2 => 27,
+            34 => 22,
+            35 => 23,
+            36 => match state {
                 3..=4 => 31,
-                11 | 14..=15 => 59,
-                _ => 44,
+                8 => 49,
+                _ => 27,
             },
-            36 => 39,
-            37 => match state {
-                8 => 9,
-                _ => 8,
+            37 => 8,
+            38 => 38,
+            39 => match state {
+                13 => 62,
+                16 => 72,
+                _ => 43,
             },
-            38 => match state {
-                13 => 61,
-                16 => 71,
-                _ => 45,
+            40 => match state {
+                8 => 50,
+                _ => 39,
             },
-            40 => 46,
-            41 => 32,
+            41 => 44,
+            42 => 32,
             _ => 0,
         }
     }
@@ -865,7 +868,7 @@ mod __parse__Program {
             36 => {
                 __state_machine::SimulatedReduce::Reduce {
                     states_to_pop: 1,
-                    nonterminal_produced: 20,
+                    nonterminal_produced: 19,
                 }
             }
             37 => {
@@ -876,56 +879,56 @@ mod __parse__Program {
             }
             38 => {
                 __state_machine::SimulatedReduce::Reduce {
-                    states_to_pop: 16,
+                    states_to_pop: 1,
                     nonterminal_produced: 21,
                 }
             }
             39 => {
                 __state_machine::SimulatedReduce::Reduce {
-                    states_to_pop: 3,
-                    nonterminal_produced: 22,
+                    states_to_pop: 1,
+                    nonterminal_produced: 21,
                 }
             }
             40 => {
                 __state_machine::SimulatedReduce::Reduce {
-                    states_to_pop: 1,
-                    nonterminal_produced: 23,
+                    states_to_pop: 16,
+                    nonterminal_produced: 22,
                 }
             }
             41 => {
                 __state_machine::SimulatedReduce::Reduce {
-                    states_to_pop: 0,
+                    states_to_pop: 3,
                     nonterminal_produced: 23,
                 }
             }
             42 => {
                 __state_machine::SimulatedReduce::Reduce {
-                    states_to_pop: 4,
+                    states_to_pop: 1,
                     nonterminal_produced: 24,
                 }
             }
             43 => {
                 __state_machine::SimulatedReduce::Reduce {
-                    states_to_pop: 2,
-                    nonterminal_produced: 25,
+                    states_to_pop: 0,
+                    nonterminal_produced: 24,
                 }
             }
             44 => {
                 __state_machine::SimulatedReduce::Reduce {
-                    states_to_pop: 1,
-                    nonterminal_produced: 26,
+                    states_to_pop: 4,
+                    nonterminal_produced: 25,
                 }
             }
             45 => {
                 __state_machine::SimulatedReduce::Reduce {
-                    states_to_pop: 1,
-                    nonterminal_produced: 27,
+                    states_to_pop: 2,
+                    nonterminal_produced: 26,
                 }
             }
             46 => {
                 __state_machine::SimulatedReduce::Reduce {
                     states_to_pop: 1,
-                    nonterminal_produced: 28,
+                    nonterminal_produced: 27,
                 }
             }
             47 => {
@@ -942,122 +945,122 @@ mod __parse__Program {
             }
             49 => {
                 __state_machine::SimulatedReduce::Reduce {
-                    states_to_pop: 1,
-                    nonterminal_produced: 29,
+                    states_to_pop: 0,
+                    nonterminal_produced: 30,
                 }
             }
             50 => {
                 __state_machine::SimulatedReduce::Reduce {
-                    states_to_pop: 0,
+                    states_to_pop: 1,
                     nonterminal_produced: 30,
                 }
             }
             51 => {
                 __state_machine::SimulatedReduce::Reduce {
-                    states_to_pop: 1,
-                    nonterminal_produced: 30,
-                }
-            }
-            52 => {
-                __state_machine::SimulatedReduce::Reduce {
                     states_to_pop: 4,
                     nonterminal_produced: 31,
                 }
             }
-            53 => {
+            52 => {
                 __state_machine::SimulatedReduce::Reduce {
                     states_to_pop: 1,
                     nonterminal_produced: 32,
                 }
             }
-            54 => {
+            53 => {
                 __state_machine::SimulatedReduce::Reduce {
                     states_to_pop: 1,
                     nonterminal_produced: 33,
                 }
             }
-            55 => {
+            54 => {
                 __state_machine::SimulatedReduce::Reduce {
                     states_to_pop: 1,
                     nonterminal_produced: 34,
                 }
             }
-            56 => {
+            55 => {
                 __state_machine::SimulatedReduce::Reduce {
                     states_to_pop: 1,
                     nonterminal_produced: 35,
                 }
             }
-            57 => {
+            56 => {
                 __state_machine::SimulatedReduce::Reduce {
                     states_to_pop: 1,
                     nonterminal_produced: 36,
                 }
             }
-            58 => {
+            57 => {
                 __state_machine::SimulatedReduce::Reduce {
                     states_to_pop: 1,
                     nonterminal_produced: 37,
                 }
             }
-            59 => {
+            58 => {
                 __state_machine::SimulatedReduce::Reduce {
                     states_to_pop: 1,
                     nonterminal_produced: 38,
                 }
             }
-            60 => {
+            59 => {
                 __state_machine::SimulatedReduce::Reduce {
                     states_to_pop: 1,
                     nonterminal_produced: 39,
                 }
             }
-            61 => {
+            60 => {
                 __state_machine::SimulatedReduce::Reduce {
                     states_to_pop: 1,
                     nonterminal_produced: 40,
+                }
+            }
+            61 => {
+                __state_machine::SimulatedReduce::Reduce {
+                    states_to_pop: 1,
+                    nonterminal_produced: 41,
                 }
             }
             62 => {
                 __state_machine::SimulatedReduce::Reduce {
                     states_to_pop: 0,
-                    nonterminal_produced: 40,
+                    nonterminal_produced: 41,
                 }
             }
             63 => {
                 __state_machine::SimulatedReduce::Reduce {
                     states_to_pop: 2,
-                    nonterminal_produced: 40,
+                    nonterminal_produced: 41,
                 }
             }
             64 => {
                 __state_machine::SimulatedReduce::Reduce {
                     states_to_pop: 1,
-                    nonterminal_produced: 40,
+                    nonterminal_produced: 41,
                 }
             }
             65 => {
                 __state_machine::SimulatedReduce::Reduce {
                     states_to_pop: 1,
-                    nonterminal_produced: 41,
+                    nonterminal_produced: 42,
                 }
             }
             66 => {
                 __state_machine::SimulatedReduce::Reduce {
                     states_to_pop: 0,
-                    nonterminal_produced: 41,
+                    nonterminal_produced: 42,
                 }
             }
             67 => {
                 __state_machine::SimulatedReduce::Reduce {
                     states_to_pop: 2,
-                    nonterminal_produced: 41,
+                    nonterminal_produced: 42,
                 }
             }
             68 => {
                 __state_machine::SimulatedReduce::Reduce {
                     states_to_pop: 1,
-                    nonterminal_produced: 41,
+                    nonterminal_produced: 42,
                 }
             }
             69 => __state_machine::SimulatedReduce::Accept,
@@ -1239,7 +1242,7 @@ mod __parse__Program {
                 __reduce28(program_information, span_maker, input, __lookahead_start, __symbols, core::marker::PhantomData::<(&())>)
             }
             29 => {
-                // CardEntryDifficulty = KeywordDifficulty, "(", NumberOrVariableSigned, "..", NumberOrVariableSigned, ")" => ActionFn(88);
+                // CardEntryDifficulty = KeywordDifficulty, "(", IntegerSigned, "..", IntegerSigned, ")" => ActionFn(89);
                 assert!(__symbols.len() >= 6);
                 let __sym5 = __pop_Variant0(__symbols);
                 let __sym4 = __pop_Variant20(__symbols);
@@ -1249,7 +1252,7 @@ mod __parse__Program {
                 let __sym0 = __pop_Variant0(__symbols);
                 let __start = __sym0.0;
                 let __end = __sym5.2;
-                let __nt = match super::__action88::<>(program_information, span_maker, input, __sym0, __sym1, __sym2, __sym3, __sym4, __sym5) {
+                let __nt = match super::__action89::<>(program_information, span_maker, input, __sym0, __sym1, __sym2, __sym3, __sym4, __sym5) {
                     Ok(v) => v,
                     Err(e) => return Some(Err(e)),
                 };
@@ -1275,29 +1278,44 @@ mod __parse__Program {
                 __reduce35(program_information, span_maker, input, __lookahead_start, __symbols, core::marker::PhantomData::<(&())>)
             }
             36 => {
-                __reduce36(program_information, span_maker, input, __lookahead_start, __symbols, core::marker::PhantomData::<(&())>)
+                // CardNameOrVariable = Spanned<Identifier> => ActionFn(13);
+                let __sym0 = __pop_Variant22(__symbols);
+                let __start = __sym0.0;
+                let __end = __sym0.2;
+                let __nt = match super::__action13::<>(program_information, span_maker, input, __sym0) {
+                    Ok(v) => v,
+                    Err(e) => return Some(Err(e)),
+                };
+                __symbols.push((__start, __Symbol::Variant15(__nt), __end));
+                (1, 19)
             }
             37 => {
                 __reduce37(program_information, span_maker, input, __lookahead_start, __symbols, core::marker::PhantomData::<(&())>)
             }
             38 => {
+                __reduce38(program_information, span_maker, input, __lookahead_start, __symbols, core::marker::PhantomData::<(&())>)
+            }
+            39 => {
+                __reduce39(program_information, span_maker, input, __lookahead_start, __symbols, core::marker::PhantomData::<(&())>)
+            }
+            40 => {
                 // DefinitionFaction = KeywordFaction, Spanned<Identifier>, "{", KeywordLeaders, "{", Spanned<TrailingComma<CardEntry>>, "}", KeywordHeroes, "{", Spanned<TrailingComma<CardEntry>>, "}", KeywordUnits, "{", Spanned<TrailingComma<CardEntry>>, "}", "}" => ActionFn(5);
                 assert!(__symbols.len() >= 16);
                 let __sym15 = __pop_Variant0(__symbols);
                 let __sym14 = __pop_Variant0(__symbols);
-                let __sym13 = __pop_Variant25(__symbols);
+                let __sym13 = __pop_Variant26(__symbols);
                 let __sym12 = __pop_Variant0(__symbols);
                 let __sym11 = __pop_Variant0(__symbols);
                 let __sym10 = __pop_Variant0(__symbols);
-                let __sym9 = __pop_Variant25(__symbols);
+                let __sym9 = __pop_Variant26(__symbols);
                 let __sym8 = __pop_Variant0(__symbols);
                 let __sym7 = __pop_Variant0(__symbols);
                 let __sym6 = __pop_Variant0(__symbols);
-                let __sym5 = __pop_Variant25(__symbols);
+                let __sym5 = __pop_Variant26(__symbols);
                 let __sym4 = __pop_Variant0(__symbols);
                 let __sym3 = __pop_Variant0(__symbols);
                 let __sym2 = __pop_Variant0(__symbols);
-                let __sym1 = __pop_Variant24(__symbols);
+                let __sym1 = __pop_Variant22(__symbols);
                 let __sym0 = __pop_Variant0(__symbols);
                 let __start = __sym0.0;
                 let __end = __sym15.2;
@@ -1305,14 +1323,8 @@ mod __parse__Program {
                     Ok(v) => v,
                     Err(e) => return Some(Err(e)),
                 };
-                __symbols.push((__start, __Symbol::Variant16(__nt), __end));
-                (16, 21)
-            }
-            39 => {
-                __reduce39(program_information, span_maker, input, __lookahead_start, __symbols, core::marker::PhantomData::<(&())>)
-            }
-            40 => {
-                __reduce40(program_information, span_maker, input, __lookahead_start, __symbols, core::marker::PhantomData::<(&())>)
+                __symbols.push((__start, __Symbol::Variant17(__nt), __end));
+                (16, 22)
             }
             41 => {
                 __reduce41(program_information, span_maker, input, __lookahead_start, __symbols, core::marker::PhantomData::<(&())>)
@@ -1333,31 +1345,13 @@ mod __parse__Program {
                 __reduce46(program_information, span_maker, input, __lookahead_start, __symbols, core::marker::PhantomData::<(&())>)
             }
             47 => {
-                // NumberOrVariable = Spanned<Identifier> => ActionFn(13);
-                let __sym0 = __pop_Variant24(__symbols);
-                let __start = __sym0.0;
-                let __end = __sym0.2;
-                let __nt = match super::__action13::<>(program_information, span_maker, input, __sym0) {
-                    Ok(v) => v,
-                    Err(e) => return Some(Err(e)),
-                };
-                __symbols.push((__start, __Symbol::Variant7(__nt), __end));
-                (1, 28)
+                __reduce47(program_information, span_maker, input, __lookahead_start, __symbols, core::marker::PhantomData::<(&())>)
             }
             48 => {
                 __reduce48(program_information, span_maker, input, __lookahead_start, __symbols, core::marker::PhantomData::<(&())>)
             }
             49 => {
-                // NumberOrVariableSigned = Spanned<Identifier> => ActionFn(15);
-                let __sym0 = __pop_Variant24(__symbols);
-                let __start = __sym0.0;
-                let __end = __sym0.2;
-                let __nt = match super::__action15::<>(program_information, span_maker, input, __sym0) {
-                    Ok(v) => v,
-                    Err(e) => return Some(Err(e)),
-                };
-                __symbols.push((__start, __Symbol::Variant20(__nt), __end));
-                (1, 29)
+                __reduce49(program_information, span_maker, input, __lookahead_start, __symbols, core::marker::PhantomData::<(&())>)
             }
             50 => {
                 __reduce50(program_information, span_maker, input, __lookahead_start, __symbols, core::marker::PhantomData::<(&())>)
@@ -1448,25 +1442,25 @@ mod __parse__Program {
             _ => __symbol_type_mismatch()
         }
     }
-    fn __pop_Variant15<
+    fn __pop_Variant16<
       'input,
     >(
         __symbols: &mut alloc::vec::Vec<(usize,__Symbol<'input>,usize)>
     ) -> (usize, Definition, usize)
      {
         match __symbols.pop() {
-            Some((__l, __Symbol::Variant15(__v), __r)) => (__l, __v, __r),
+            Some((__l, __Symbol::Variant16(__v), __r)) => (__l, __v, __r),
             _ => __symbol_type_mismatch()
         }
     }
-    fn __pop_Variant16<
+    fn __pop_Variant17<
       'input,
     >(
         __symbols: &mut alloc::vec::Vec<(usize,__Symbol<'input>,usize)>
     ) -> (usize, DefinitionFaction, usize)
      {
         match __symbols.pop() {
-            Some((__l, __Symbol::Variant16(__v), __r)) => (__l, __v, __r),
+            Some((__l, __Symbol::Variant17(__v), __r)) => (__l, __v, __r),
             _ => __symbol_type_mismatch()
         }
     }
@@ -1514,14 +1508,36 @@ mod __parse__Program {
             _ => __symbol_type_mismatch()
         }
     }
-    fn __pop_Variant22<
+    fn __pop_Variant23<
       'input,
     >(
         __symbols: &mut alloc::vec::Vec<(usize,__Symbol<'input>,usize)>
     ) -> (usize, SpannedNode<DefinitionFaction>, usize)
      {
         match __symbols.pop() {
+            Some((__l, __Symbol::Variant23(__v), __r)) => (__l, __v, __r),
+            _ => __symbol_type_mismatch()
+        }
+    }
+    fn __pop_Variant22<
+      'input,
+    >(
+        __symbols: &mut alloc::vec::Vec<(usize,__Symbol<'input>,usize)>
+    ) -> (usize, SpannedNode<String>, usize)
+     {
+        match __symbols.pop() {
             Some((__l, __Symbol::Variant22(__v), __r)) => (__l, __v, __r),
+            _ => __symbol_type_mismatch()
+        }
+    }
+    fn __pop_Variant26<
+      'input,
+    >(
+        __symbols: &mut alloc::vec::Vec<(usize,__Symbol<'input>,usize)>
+    ) -> (usize, SpannedNode<Vec<CardEntry>>, usize)
+     {
+        match __symbols.pop() {
+            Some((__l, __Symbol::Variant26(__v), __r)) => (__l, __v, __r),
             _ => __symbol_type_mismatch()
         }
     }
@@ -1529,32 +1545,10 @@ mod __parse__Program {
       'input,
     >(
         __symbols: &mut alloc::vec::Vec<(usize,__Symbol<'input>,usize)>
-    ) -> (usize, SpannedNode<String>, usize)
-     {
-        match __symbols.pop() {
-            Some((__l, __Symbol::Variant24(__v), __r)) => (__l, __v, __r),
-            _ => __symbol_type_mismatch()
-        }
-    }
-    fn __pop_Variant25<
-      'input,
-    >(
-        __symbols: &mut alloc::vec::Vec<(usize,__Symbol<'input>,usize)>
-    ) -> (usize, SpannedNode<Vec<CardEntry>>, usize)
-     {
-        match __symbols.pop() {
-            Some((__l, __Symbol::Variant25(__v), __r)) => (__l, __v, __r),
-            _ => __symbol_type_mismatch()
-        }
-    }
-    fn __pop_Variant23<
-      'input,
-    >(
-        __symbols: &mut alloc::vec::Vec<(usize,__Symbol<'input>,usize)>
     ) -> (usize, SpannedNode<Vec<DefinitionVariable>>, usize)
      {
         match __symbols.pop() {
-            Some((__l, __Symbol::Variant23(__v), __r)) => (__l, __v, __r),
+            Some((__l, __Symbol::Variant24(__v), __r)) => (__l, __v, __r),
             _ => __symbol_type_mismatch()
         }
     }
@@ -1569,36 +1563,47 @@ mod __parse__Program {
             _ => __symbol_type_mismatch()
         }
     }
-    fn __pop_Variant19<
+    fn __pop_Variant25<
+      'input,
+    >(
+        __symbols: &mut alloc::vec::Vec<(usize,__Symbol<'input>,usize)>
+    ) -> (usize, SpannedNode<&'input str>, usize)
+     {
+        match __symbols.pop() {
+            Some((__l, __Symbol::Variant25(__v), __r)) => (__l, __v, __r),
+            _ => __symbol_type_mismatch()
+        }
+    }
+    fn __pop_Variant15<
       'input,
     >(
         __symbols: &mut alloc::vec::Vec<(usize,__Symbol<'input>,usize)>
     ) -> (usize, String, usize)
      {
         match __symbols.pop() {
-            Some((__l, __Symbol::Variant19(__v), __r)) => (__l, __v, __r),
+            Some((__l, __Symbol::Variant15(__v), __r)) => (__l, __v, __r),
             _ => __symbol_type_mismatch()
         }
     }
-    fn __pop_Variant26<
+    fn __pop_Variant27<
       'input,
     >(
         __symbols: &mut alloc::vec::Vec<(usize,__Symbol<'input>,usize)>
     ) -> (usize, Vec<CardEntry>, usize)
      {
         match __symbols.pop() {
-            Some((__l, __Symbol::Variant26(__v), __r)) => (__l, __v, __r),
+            Some((__l, __Symbol::Variant27(__v), __r)) => (__l, __v, __r),
             _ => __symbol_type_mismatch()
         }
     }
-    fn __pop_Variant18<
+    fn __pop_Variant19<
       'input,
     >(
         __symbols: &mut alloc::vec::Vec<(usize,__Symbol<'input>,usize)>
     ) -> (usize, Vec<DefinitionVariable>, usize)
      {
         match __symbols.pop() {
-            Some((__l, __Symbol::Variant18(__v), __r)) => (__l, __v, __r),
+            Some((__l, __Symbol::Variant19(__v), __r)) => (__l, __v, __r),
             _ => __symbol_type_mismatch()
         }
     }
@@ -1657,14 +1662,14 @@ mod __parse__Program {
             _ => __symbol_type_mismatch()
         }
     }
-    fn __pop_Variant17<
+    fn __pop_Variant18<
       'input,
     >(
         __symbols: &mut alloc::vec::Vec<(usize,__Symbol<'input>,usize)>
     ) -> (usize, core::option::Option<DefinitionVariable>, usize)
      {
         match __symbols.pop() {
-            Some((__l, __Symbol::Variant17(__v), __r)) => (__l, __v, __r),
+            Some((__l, __Symbol::Variant18(__v), __r)) => (__l, __v, __r),
             _ => __symbol_type_mismatch()
         }
     }
@@ -2043,7 +2048,7 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // (KeywordPoints "(" <NumberOrVariable> ")") = KeywordPoints, "(", NumberOrVariable, ")" => ActionFn(28);
+        // (KeywordPoints "(" <Integer> ")") = KeywordPoints, "(", Integer, ")" => ActionFn(27);
         assert!(__symbols.len() >= 4);
         let __sym3 = __pop_Variant0(__symbols);
         let __sym2 = __pop_Variant7(__symbols);
@@ -2051,7 +2056,7 @@ mod __parse__Program {
         let __sym0 = __pop_Variant0(__symbols);
         let __start = __sym0.0;
         let __end = __sym3.2;
-        let __nt = super::__action28::<>(program_information, span_maker, input, __sym0, __sym1, __sym2, __sym3);
+        let __nt = super::__action27::<>(program_information, span_maker, input, __sym0, __sym1, __sym2, __sym3);
         __symbols.push((__start, __Symbol::Variant7(__nt), __end));
         (4, 9)
     }
@@ -2066,10 +2071,10 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // @L =  => ActionFn(26);
+        // @L =  => ActionFn(25);
         let __start = __lookahead_start.cloned().or_else(|| __symbols.last().map(|s| s.2.clone())).unwrap_or_default();
         let __end = __start.clone();
-        let __nt = super::__action26::<>(program_information, span_maker, input, &__start, &__end);
+        let __nt = super::__action25::<>(program_information, span_maker, input, &__start, &__end);
         __symbols.push((__start, __Symbol::Variant8(__nt), __end));
         (0, 10)
     }
@@ -2084,10 +2089,10 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // @R =  => ActionFn(25);
+        // @R =  => ActionFn(24);
         let __start = __lookahead_start.cloned().or_else(|| __symbols.last().map(|s| s.2.clone())).unwrap_or_default();
         let __end = __start.clone();
-        let __nt = super::__action25::<>(program_information, span_maker, input, &__start, &__end);
+        let __nt = super::__action24::<>(program_information, span_maker, input, &__start, &__end);
         __symbols.push((__start, __Symbol::Variant8(__nt), __end));
         (0, 11)
     }
@@ -2102,11 +2107,11 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // Boolean = "true" => ActionFn(19);
+        // Boolean = "true" => ActionFn(18);
         let __sym0 = __pop_Variant0(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
-        let __nt = super::__action19::<>(program_information, span_maker, input, __sym0);
+        let __nt = super::__action18::<>(program_information, span_maker, input, __sym0);
         __symbols.push((__start, __Symbol::Variant9(__nt), __end));
         (1, 12)
     }
@@ -2121,11 +2126,11 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // Boolean = "false" => ActionFn(20);
+        // Boolean = "false" => ActionFn(19);
         let __sym0 = __pop_Variant0(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
-        let __nt = super::__action20::<>(program_information, span_maker, input, __sym0);
+        let __nt = super::__action19::<>(program_information, span_maker, input, __sym0);
         __symbols.push((__start, __Symbol::Variant9(__nt), __end));
         (1, 12)
     }
@@ -2140,15 +2145,15 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // CardEntry = Spanned<NumberOrVariable>, Spanned<NumberOrVariable>, CardEntryPoints, CardEntryDifficulty => ActionFn(103);
+        // CardEntry = Spanned<Integer>, Spanned<CardNameOrVariable>, CardEntryPoints, CardEntryDifficulty => ActionFn(105);
         assert!(__symbols.len() >= 4);
         let __sym3 = __pop_Variant11(__symbols);
         let __sym2 = __pop_Variant13(__symbols);
-        let __sym1 = __pop_Variant13(__symbols);
+        let __sym1 = __pop_Variant22(__symbols);
         let __sym0 = __pop_Variant13(__symbols);
         let __start = __sym0.0;
         let __end = __sym3.2;
-        let __nt = super::__action103::<>(program_information, span_maker, input, __sym0, __sym1, __sym2, __sym3);
+        let __nt = super::__action105::<>(program_information, span_maker, input, __sym0, __sym1, __sym2, __sym3);
         __symbols.push((__start, __Symbol::Variant1(__nt), __end));
         (4, 13)
     }
@@ -2163,14 +2168,14 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // CardEntry = Spanned<NumberOrVariable>, Spanned<NumberOrVariable>, CardEntryDifficulty => ActionFn(104);
+        // CardEntry = Spanned<Integer>, Spanned<CardNameOrVariable>, CardEntryDifficulty => ActionFn(106);
         assert!(__symbols.len() >= 3);
         let __sym2 = __pop_Variant11(__symbols);
-        let __sym1 = __pop_Variant13(__symbols);
+        let __sym1 = __pop_Variant22(__symbols);
         let __sym0 = __pop_Variant13(__symbols);
         let __start = __sym0.0;
         let __end = __sym2.2;
-        let __nt = super::__action104::<>(program_information, span_maker, input, __sym0, __sym1, __sym2);
+        let __nt = super::__action106::<>(program_information, span_maker, input, __sym0, __sym1, __sym2);
         __symbols.push((__start, __Symbol::Variant1(__nt), __end));
         (3, 13)
     }
@@ -2185,14 +2190,14 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // CardEntry = Spanned<NumberOrVariable>, Spanned<NumberOrVariable>, CardEntryPoints => ActionFn(105);
+        // CardEntry = Spanned<Integer>, Spanned<CardNameOrVariable>, CardEntryPoints => ActionFn(107);
         assert!(__symbols.len() >= 3);
         let __sym2 = __pop_Variant13(__symbols);
-        let __sym1 = __pop_Variant13(__symbols);
+        let __sym1 = __pop_Variant22(__symbols);
         let __sym0 = __pop_Variant13(__symbols);
         let __start = __sym0.0;
         let __end = __sym2.2;
-        let __nt = super::__action105::<>(program_information, span_maker, input, __sym0, __sym1, __sym2);
+        let __nt = super::__action107::<>(program_information, span_maker, input, __sym0, __sym1, __sym2);
         __symbols.push((__start, __Symbol::Variant1(__nt), __end));
         (3, 13)
     }
@@ -2207,13 +2212,13 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // CardEntry = Spanned<NumberOrVariable>, Spanned<NumberOrVariable> => ActionFn(106);
+        // CardEntry = Spanned<Integer>, Spanned<CardNameOrVariable> => ActionFn(108);
         assert!(__symbols.len() >= 2);
-        let __sym1 = __pop_Variant13(__symbols);
+        let __sym1 = __pop_Variant22(__symbols);
         let __sym0 = __pop_Variant13(__symbols);
         let __start = __sym0.0;
         let __end = __sym1.2;
-        let __nt = super::__action106::<>(program_information, span_maker, input, __sym0, __sym1);
+        let __nt = super::__action108::<>(program_information, span_maker, input, __sym0, __sym1);
         __symbols.push((__start, __Symbol::Variant1(__nt), __end));
         (2, 13)
     }
@@ -2265,7 +2270,7 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // CardEntryDifficulty = KeywordDifficulty, "(", NumberOrVariableSigned, ")" => ActionFn(85);
+        // CardEntryDifficulty = KeywordDifficulty, "(", IntegerSigned, ")" => ActionFn(86);
         assert!(__symbols.len() >= 4);
         let __sym3 = __pop_Variant0(__symbols);
         let __sym2 = __pop_Variant20(__symbols);
@@ -2273,7 +2278,7 @@ mod __parse__Program {
         let __sym0 = __pop_Variant0(__symbols);
         let __start = __sym0.0;
         let __end = __sym3.2;
-        let __nt = super::__action85::<>(program_information, span_maker, input, __sym0, __sym1, __sym2, __sym3);
+        let __nt = super::__action86::<>(program_information, span_maker, input, __sym0, __sym1, __sym2, __sym3);
         __symbols.push((__start, __Symbol::Variant11(__nt), __end));
         (4, 15)
     }
@@ -2288,7 +2293,7 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // CardEntryDifficulty = KeywordDifficulty, "(", NumberOrVariableSigned, "..", ")" => ActionFn(86);
+        // CardEntryDifficulty = KeywordDifficulty, "(", IntegerSigned, "..", ")" => ActionFn(87);
         assert!(__symbols.len() >= 5);
         let __sym4 = __pop_Variant0(__symbols);
         let __sym3 = __pop_Variant0(__symbols);
@@ -2297,7 +2302,7 @@ mod __parse__Program {
         let __sym0 = __pop_Variant0(__symbols);
         let __start = __sym0.0;
         let __end = __sym4.2;
-        let __nt = super::__action86::<>(program_information, span_maker, input, __sym0, __sym1, __sym2, __sym3, __sym4);
+        let __nt = super::__action87::<>(program_information, span_maker, input, __sym0, __sym1, __sym2, __sym3, __sym4);
         __symbols.push((__start, __Symbol::Variant11(__nt), __end));
         (5, 15)
     }
@@ -2312,7 +2317,7 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // CardEntryDifficulty = KeywordDifficulty, "(", "..", NumberOrVariableSigned, ")" => ActionFn(87);
+        // CardEntryDifficulty = KeywordDifficulty, "(", "..", IntegerSigned, ")" => ActionFn(88);
         assert!(__symbols.len() >= 5);
         let __sym4 = __pop_Variant0(__symbols);
         let __sym3 = __pop_Variant20(__symbols);
@@ -2321,7 +2326,7 @@ mod __parse__Program {
         let __sym0 = __pop_Variant0(__symbols);
         let __start = __sym0.0;
         let __end = __sym4.2;
-        let __nt = super::__action87::<>(program_information, span_maker, input, __sym0, __sym1, __sym2, __sym3, __sym4);
+        let __nt = super::__action88::<>(program_information, span_maker, input, __sym0, __sym1, __sym2, __sym3, __sym4);
         __symbols.push((__start, __Symbol::Variant11(__nt), __end));
         (5, 15)
     }
@@ -2336,11 +2341,11 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // CardEntryDifficulty? = CardEntryDifficulty => ActionFn(29);
+        // CardEntryDifficulty? = CardEntryDifficulty => ActionFn(28);
         let __sym0 = __pop_Variant11(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
-        let __nt = super::__action29::<>(program_information, span_maker, input, __sym0);
+        let __nt = super::__action28::<>(program_information, span_maker, input, __sym0);
         __symbols.push((__start, __Symbol::Variant12(__nt), __end));
         (1, 16)
     }
@@ -2355,10 +2360,10 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // CardEntryDifficulty? =  => ActionFn(30);
+        // CardEntryDifficulty? =  => ActionFn(29);
         let __start = __lookahead_start.cloned().or_else(|| __symbols.last().map(|s| s.2.clone())).unwrap_or_default();
         let __end = __start.clone();
-        let __nt = super::__action30::<>(program_information, span_maker, input, &__start, &__end);
+        let __nt = super::__action29::<>(program_information, span_maker, input, &__start, &__end);
         __symbols.push((__start, __Symbol::Variant12(__nt), __end));
         (0, 16)
     }
@@ -2373,7 +2378,7 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // CardEntryPoints = Spanned<(KeywordPoints "(" <NumberOrVariable> ")")> => ActionFn(7);
+        // CardEntryPoints = Spanned<(KeywordPoints "(" <Integer> ")")> => ActionFn(7);
         let __sym0 = __pop_Variant13(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
@@ -2392,11 +2397,11 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // CardEntryPoints? = CardEntryPoints => ActionFn(31);
+        // CardEntryPoints? = CardEntryPoints => ActionFn(30);
         let __sym0 = __pop_Variant13(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
-        let __nt = super::__action31::<>(program_information, span_maker, input, __sym0);
+        let __nt = super::__action30::<>(program_information, span_maker, input, __sym0);
         __symbols.push((__start, __Symbol::Variant14(__nt), __end));
         (1, 18)
     }
@@ -2411,10 +2416,10 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // CardEntryPoints? =  => ActionFn(32);
+        // CardEntryPoints? =  => ActionFn(31);
         let __start = __lookahead_start.cloned().or_else(|| __symbols.last().map(|s| s.2.clone())).unwrap_or_default();
         let __end = __start.clone();
-        let __nt = super::__action32::<>(program_information, span_maker, input, &__start, &__end);
+        let __nt = super::__action31::<>(program_information, span_maker, input, &__start, &__end);
         __symbols.push((__start, __Symbol::Variant14(__nt), __end));
         (0, 18)
     }
@@ -2429,32 +2434,13 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // CharLiteral = r#"'[^']*'"# => ActionFn(23);
+        // CardNameOrVariable = StringLiteral => ActionFn(12);
         let __sym0 = __pop_Variant0(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
-        let __nt = super::__action23::<>(program_information, span_maker, input, __sym0);
-        __symbols.push((__start, __Symbol::Variant0(__nt), __end));
-        (1, 19)
-    }
-    pub(crate) fn __reduce36<
-        'input,
-    >(
-        program_information: &mut ProgramInformation,
-        span_maker: &mut SpanMaker<'input>,
-        input: &'input str,
-        __lookahead_start: Option<&usize>,
-        __symbols: &mut alloc::vec::Vec<(usize,__Symbol<'input>,usize)>,
-        _: core::marker::PhantomData<(&'input ())>,
-    ) -> (usize, usize)
-    {
-        // Definition = Spanned<DefinitionVariables> => ActionFn(2);
-        let __sym0 = __pop_Variant23(__symbols);
-        let __start = __sym0.0;
-        let __end = __sym0.2;
-        let __nt = super::__action2::<>(program_information, span_maker, input, __sym0);
+        let __nt = super::__action12::<>(program_information, span_maker, input, __sym0);
         __symbols.push((__start, __Symbol::Variant15(__nt), __end));
-        (1, 20)
+        (1, 19)
     }
     pub(crate) fn __reduce37<
         'input,
@@ -2467,13 +2453,32 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // Definition = Spanned<DefinitionFaction> => ActionFn(3);
-        let __sym0 = __pop_Variant22(__symbols);
+        // CharLiteral = r#"'[^']*'"# => ActionFn(22);
+        let __sym0 = __pop_Variant0(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
-        let __nt = super::__action3::<>(program_information, span_maker, input, __sym0);
-        __symbols.push((__start, __Symbol::Variant15(__nt), __end));
+        let __nt = super::__action22::<>(program_information, span_maker, input, __sym0);
+        __symbols.push((__start, __Symbol::Variant0(__nt), __end));
         (1, 20)
+    }
+    pub(crate) fn __reduce38<
+        'input,
+    >(
+        program_information: &mut ProgramInformation,
+        span_maker: &mut SpanMaker<'input>,
+        input: &'input str,
+        __lookahead_start: Option<&usize>,
+        __symbols: &mut alloc::vec::Vec<(usize,__Symbol<'input>,usize)>,
+        _: core::marker::PhantomData<(&'input ())>,
+    ) -> (usize, usize)
+    {
+        // Definition = Spanned<DefinitionVariables> => ActionFn(2);
+        let __sym0 = __pop_Variant24(__symbols);
+        let __start = __sym0.0;
+        let __end = __sym0.2;
+        let __nt = super::__action2::<>(program_information, span_maker, input, __sym0);
+        __symbols.push((__start, __Symbol::Variant16(__nt), __end));
+        (1, 21)
     }
     pub(crate) fn __reduce39<
         'input,
@@ -2486,18 +2491,37 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // DefinitionVariable = Spanned<Identifier>, "=", Spanned<Integer> => ActionFn(16);
+        // Definition = Spanned<DefinitionFaction> => ActionFn(3);
+        let __sym0 = __pop_Variant23(__symbols);
+        let __start = __sym0.0;
+        let __end = __sym0.2;
+        let __nt = super::__action3::<>(program_information, span_maker, input, __sym0);
+        __symbols.push((__start, __Symbol::Variant16(__nt), __end));
+        (1, 21)
+    }
+    pub(crate) fn __reduce41<
+        'input,
+    >(
+        program_information: &mut ProgramInformation,
+        span_maker: &mut SpanMaker<'input>,
+        input: &'input str,
+        __lookahead_start: Option<&usize>,
+        __symbols: &mut alloc::vec::Vec<(usize,__Symbol<'input>,usize)>,
+        _: core::marker::PhantomData<(&'input ())>,
+    ) -> (usize, usize)
+    {
+        // DefinitionVariable = Spanned<Identifier>, "=", Spanned<StringLiteral> => ActionFn(15);
         assert!(__symbols.len() >= 3);
-        let __sym2 = __pop_Variant13(__symbols);
+        let __sym2 = __pop_Variant25(__symbols);
         let __sym1 = __pop_Variant0(__symbols);
-        let __sym0 = __pop_Variant24(__symbols);
+        let __sym0 = __pop_Variant22(__symbols);
         let __start = __sym0.0;
         let __end = __sym2.2;
-        let __nt = super::__action16::<>(program_information, span_maker, input, __sym0, __sym1, __sym2);
+        let __nt = super::__action15::<>(program_information, span_maker, input, __sym0, __sym1, __sym2);
         __symbols.push((__start, __Symbol::Variant3(__nt), __end));
-        (3, 22)
+        (3, 23)
     }
-    pub(crate) fn __reduce40<
+    pub(crate) fn __reduce42<
         'input,
     >(
         program_information: &mut ProgramInformation,
@@ -2513,10 +2537,10 @@ mod __parse__Program {
         let __start = __sym0.0;
         let __end = __sym0.2;
         let __nt = super::__action46::<>(program_information, span_maker, input, __sym0);
-        __symbols.push((__start, __Symbol::Variant17(__nt), __end));
-        (1, 23)
+        __symbols.push((__start, __Symbol::Variant18(__nt), __end));
+        (1, 24)
     }
-    pub(crate) fn __reduce41<
+    pub(crate) fn __reduce43<
         'input,
     >(
         program_information: &mut ProgramInformation,
@@ -2531,10 +2555,10 @@ mod __parse__Program {
         let __start = __lookahead_start.cloned().or_else(|| __symbols.last().map(|s| s.2.clone())).unwrap_or_default();
         let __end = __start.clone();
         let __nt = super::__action47::<>(program_information, span_maker, input, &__start, &__end);
-        __symbols.push((__start, __Symbol::Variant17(__nt), __end));
-        (0, 23)
+        __symbols.push((__start, __Symbol::Variant18(__nt), __end));
+        (0, 24)
     }
-    pub(crate) fn __reduce42<
+    pub(crate) fn __reduce44<
         'input,
     >(
         program_information: &mut ProgramInformation,
@@ -2548,54 +2572,14 @@ mod __parse__Program {
         // DefinitionVariables = KeywordVariables, "{", TrailingComma<DefinitionVariable>, "}" => ActionFn(4);
         assert!(__symbols.len() >= 4);
         let __sym3 = __pop_Variant0(__symbols);
-        let __sym2 = __pop_Variant18(__symbols);
+        let __sym2 = __pop_Variant19(__symbols);
         let __sym1 = __pop_Variant0(__symbols);
         let __sym0 = __pop_Variant0(__symbols);
         let __start = __sym0.0;
         let __end = __sym3.2;
         let __nt = super::__action4::<>(program_information, span_maker, input, __sym0, __sym1, __sym2, __sym3);
-        __symbols.push((__start, __Symbol::Variant18(__nt), __end));
-        (4, 24)
-    }
-    pub(crate) fn __reduce43<
-        'input,
-    >(
-        program_information: &mut ProgramInformation,
-        span_maker: &mut SpanMaker<'input>,
-        input: &'input str,
-        __lookahead_start: Option<&usize>,
-        __symbols: &mut alloc::vec::Vec<(usize,__Symbol<'input>,usize)>,
-        _: core::marker::PhantomData<(&'input ())>,
-    ) -> (usize, usize)
-    {
-        // Float = Integer, r#"\\.[0-9]*"# => ActionFn(17);
-        assert!(__symbols.len() >= 2);
-        let __sym1 = __pop_Variant0(__symbols);
-        let __sym0 = __pop_Variant7(__symbols);
-        let __start = __sym0.0;
-        let __end = __sym1.2;
-        let __nt = super::__action17::<>(program_information, span_maker, input, __sym0, __sym1);
         __symbols.push((__start, __Symbol::Variant19(__nt), __end));
-        (2, 25)
-    }
-    pub(crate) fn __reduce44<
-        'input,
-    >(
-        program_information: &mut ProgramInformation,
-        span_maker: &mut SpanMaker<'input>,
-        input: &'input str,
-        __lookahead_start: Option<&usize>,
-        __symbols: &mut alloc::vec::Vec<(usize,__Symbol<'input>,usize)>,
-        _: core::marker::PhantomData<(&'input ())>,
-    ) -> (usize, usize)
-    {
-        // Identifier = IdentifierRegex => ActionFn(21);
-        let __sym0 = __pop_Variant0(__symbols);
-        let __start = __sym0.0;
-        let __end = __sym0.2;
-        let __nt = super::__action21::<>(program_information, span_maker, input, __sym0);
-        __symbols.push((__start, __Symbol::Variant19(__nt), __end));
-        (1, 26)
+        (4, 25)
     }
     pub(crate) fn __reduce45<
         'input,
@@ -2608,13 +2592,15 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // Integer = r#"[0-9]+"# => ActionFn(18);
-        let __sym0 = __pop_Variant0(__symbols);
+        // Float = Integer, r#"\\.[0-9]*"# => ActionFn(16);
+        assert!(__symbols.len() >= 2);
+        let __sym1 = __pop_Variant0(__symbols);
+        let __sym0 = __pop_Variant7(__symbols);
         let __start = __sym0.0;
-        let __end = __sym0.2;
-        let __nt = super::__action18::<>(program_information, span_maker, input, __sym0);
-        __symbols.push((__start, __Symbol::Variant7(__nt), __end));
-        (1, 27)
+        let __end = __sym1.2;
+        let __nt = super::__action16::<>(program_information, span_maker, input, __sym0, __sym1);
+        __symbols.push((__start, __Symbol::Variant15(__nt), __end));
+        (2, 26)
     }
     pub(crate) fn __reduce46<
         'input,
@@ -2627,11 +2613,30 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // NumberOrVariable = Integer => ActionFn(12);
-        let __sym0 = __pop_Variant7(__symbols);
+        // Identifier = IdentifierRegex => ActionFn(20);
+        let __sym0 = __pop_Variant0(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
-        let __nt = super::__action12::<>(program_information, span_maker, input, __sym0);
+        let __nt = super::__action20::<>(program_information, span_maker, input, __sym0);
+        __symbols.push((__start, __Symbol::Variant15(__nt), __end));
+        (1, 27)
+    }
+    pub(crate) fn __reduce47<
+        'input,
+    >(
+        program_information: &mut ProgramInformation,
+        span_maker: &mut SpanMaker<'input>,
+        input: &'input str,
+        __lookahead_start: Option<&usize>,
+        __symbols: &mut alloc::vec::Vec<(usize,__Symbol<'input>,usize)>,
+        _: core::marker::PhantomData<(&'input ())>,
+    ) -> (usize, usize)
+    {
+        // Integer = r#"[0-9]+"# => ActionFn(17);
+        let __sym0 = __pop_Variant0(__symbols);
+        let __start = __sym0.0;
+        let __end = __sym0.2;
+        let __nt = super::__action17::<>(program_information, span_maker, input, __sym0);
         __symbols.push((__start, __Symbol::Variant7(__nt), __end));
         (1, 28)
     }
@@ -2646,7 +2651,7 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // NumberOrVariableSigned = Integer => ActionFn(14);
+        // IntegerSigned = Integer => ActionFn(14);
         let __sym0 = __pop_Variant7(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
@@ -2654,7 +2659,7 @@ mod __parse__Program {
         __symbols.push((__start, __Symbol::Variant20(__nt), __end));
         (1, 29)
     }
-    pub(crate) fn __reduce50<
+    pub(crate) fn __reduce49<
         'input,
     >(
         program_information: &mut ProgramInformation,
@@ -2672,7 +2677,7 @@ mod __parse__Program {
         __symbols.push((__start, __Symbol::Variant21(__nt), __end));
         (0, 30)
     }
-    pub(crate) fn __reduce51<
+    pub(crate) fn __reduce50<
         'input,
     >(
         program_information: &mut ProgramInformation,
@@ -2691,6 +2696,29 @@ mod __parse__Program {
         __symbols.push((__start, __Symbol::Variant21(__nt), __end));
         (1, 30)
     }
+    pub(crate) fn __reduce51<
+        'input,
+    >(
+        program_information: &mut ProgramInformation,
+        span_maker: &mut SpanMaker<'input>,
+        input: &'input str,
+        __lookahead_start: Option<&usize>,
+        __symbols: &mut alloc::vec::Vec<(usize,__Symbol<'input>,usize)>,
+        _: core::marker::PhantomData<(&'input ())>,
+    ) -> (usize, usize)
+    {
+        // Spanned<(KeywordPoints "(" <Integer> ")")> = KeywordPoints, "(", Integer, ")" => ActionFn(90);
+        assert!(__symbols.len() >= 4);
+        let __sym3 = __pop_Variant0(__symbols);
+        let __sym2 = __pop_Variant7(__symbols);
+        let __sym1 = __pop_Variant0(__symbols);
+        let __sym0 = __pop_Variant0(__symbols);
+        let __start = __sym0.0;
+        let __end = __sym3.2;
+        let __nt = super::__action90::<>(program_information, span_maker, input, __sym0, __sym1, __sym2, __sym3);
+        __symbols.push((__start, __Symbol::Variant13(__nt), __end));
+        (4, 31)
+    }
     pub(crate) fn __reduce52<
         'input,
     >(
@@ -2702,17 +2730,13 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // Spanned<(KeywordPoints "(" <NumberOrVariable> ")")> = KeywordPoints, "(", NumberOrVariable, ")" => ActionFn(89);
-        assert!(__symbols.len() >= 4);
-        let __sym3 = __pop_Variant0(__symbols);
-        let __sym2 = __pop_Variant7(__symbols);
-        let __sym1 = __pop_Variant0(__symbols);
-        let __sym0 = __pop_Variant0(__symbols);
+        // Spanned<CardNameOrVariable> = CardNameOrVariable => ActionFn(91);
+        let __sym0 = __pop_Variant15(__symbols);
         let __start = __sym0.0;
-        let __end = __sym3.2;
-        let __nt = super::__action89::<>(program_information, span_maker, input, __sym0, __sym1, __sym2, __sym3);
-        __symbols.push((__start, __Symbol::Variant13(__nt), __end));
-        (4, 31)
+        let __end = __sym0.2;
+        let __nt = super::__action91::<>(program_information, span_maker, input, __sym0);
+        __symbols.push((__start, __Symbol::Variant22(__nt), __end));
+        (1, 32)
     }
     pub(crate) fn __reduce53<
         'input,
@@ -2725,13 +2749,13 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // Spanned<Definition> = Definition => ActionFn(90);
-        let __sym0 = __pop_Variant15(__symbols);
+        // Spanned<Definition> = Definition => ActionFn(92);
+        let __sym0 = __pop_Variant16(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
-        let __nt = super::__action90::<>(program_information, span_maker, input, __sym0);
+        let __nt = super::__action92::<>(program_information, span_maker, input, __sym0);
         __symbols.push((__start, __Symbol::Variant5(__nt), __end));
-        (1, 32)
+        (1, 33)
     }
     pub(crate) fn __reduce54<
         'input,
@@ -2744,13 +2768,13 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // Spanned<DefinitionFaction> = DefinitionFaction => ActionFn(91);
-        let __sym0 = __pop_Variant16(__symbols);
+        // Spanned<DefinitionFaction> = DefinitionFaction => ActionFn(93);
+        let __sym0 = __pop_Variant17(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
-        let __nt = super::__action91::<>(program_information, span_maker, input, __sym0);
-        __symbols.push((__start, __Symbol::Variant22(__nt), __end));
-        (1, 33)
+        let __nt = super::__action93::<>(program_information, span_maker, input, __sym0);
+        __symbols.push((__start, __Symbol::Variant23(__nt), __end));
+        (1, 34)
     }
     pub(crate) fn __reduce55<
         'input,
@@ -2763,13 +2787,13 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // Spanned<DefinitionVariables> = DefinitionVariables => ActionFn(92);
-        let __sym0 = __pop_Variant18(__symbols);
+        // Spanned<DefinitionVariables> = DefinitionVariables => ActionFn(94);
+        let __sym0 = __pop_Variant19(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
-        let __nt = super::__action92::<>(program_information, span_maker, input, __sym0);
-        __symbols.push((__start, __Symbol::Variant23(__nt), __end));
-        (1, 34)
+        let __nt = super::__action94::<>(program_information, span_maker, input, __sym0);
+        __symbols.push((__start, __Symbol::Variant24(__nt), __end));
+        (1, 35)
     }
     pub(crate) fn __reduce56<
         'input,
@@ -2782,13 +2806,13 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // Spanned<Identifier> = Identifier => ActionFn(93);
-        let __sym0 = __pop_Variant19(__symbols);
+        // Spanned<Identifier> = Identifier => ActionFn(95);
+        let __sym0 = __pop_Variant15(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
-        let __nt = super::__action93::<>(program_information, span_maker, input, __sym0);
-        __symbols.push((__start, __Symbol::Variant24(__nt), __end));
-        (1, 35)
+        let __nt = super::__action95::<>(program_information, span_maker, input, __sym0);
+        __symbols.push((__start, __Symbol::Variant22(__nt), __end));
+        (1, 36)
     }
     pub(crate) fn __reduce57<
         'input,
@@ -2801,13 +2825,13 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // Spanned<Integer> = Integer => ActionFn(94);
+        // Spanned<Integer> = Integer => ActionFn(96);
         let __sym0 = __pop_Variant7(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
-        let __nt = super::__action94::<>(program_information, span_maker, input, __sym0);
+        let __nt = super::__action96::<>(program_information, span_maker, input, __sym0);
         __symbols.push((__start, __Symbol::Variant13(__nt), __end));
-        (1, 36)
+        (1, 37)
     }
     pub(crate) fn __reduce58<
         'input,
@@ -2820,13 +2844,13 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // Spanned<NumberOrVariable> = NumberOrVariable => ActionFn(95);
-        let __sym0 = __pop_Variant7(__symbols);
+        // Spanned<StringLiteral> = StringLiteral => ActionFn(97);
+        let __sym0 = __pop_Variant0(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
-        let __nt = super::__action95::<>(program_information, span_maker, input, __sym0);
-        __symbols.push((__start, __Symbol::Variant13(__nt), __end));
-        (1, 37)
+        let __nt = super::__action97::<>(program_information, span_maker, input, __sym0);
+        __symbols.push((__start, __Symbol::Variant25(__nt), __end));
+        (1, 38)
     }
     pub(crate) fn __reduce59<
         'input,
@@ -2839,13 +2863,13 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // Spanned<TrailingComma<CardEntry>> = TrailingComma<CardEntry> => ActionFn(96);
-        let __sym0 = __pop_Variant26(__symbols);
+        // Spanned<TrailingComma<CardEntry>> = TrailingComma<CardEntry> => ActionFn(98);
+        let __sym0 = __pop_Variant27(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
-        let __nt = super::__action96::<>(program_information, span_maker, input, __sym0);
-        __symbols.push((__start, __Symbol::Variant25(__nt), __end));
-        (1, 38)
+        let __nt = super::__action98::<>(program_information, span_maker, input, __sym0);
+        __symbols.push((__start, __Symbol::Variant26(__nt), __end));
+        (1, 39)
     }
     pub(crate) fn __reduce60<
         'input,
@@ -2858,13 +2882,13 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // StringLiteral = r#"\"[^\"]*\""# => ActionFn(22);
+        // StringLiteral = r#"\"[^\"]*\""# => ActionFn(21);
         let __sym0 = __pop_Variant0(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
-        let __nt = super::__action22::<>(program_information, span_maker, input, __sym0);
+        let __nt = super::__action21::<>(program_information, span_maker, input, __sym0);
         __symbols.push((__start, __Symbol::Variant0(__nt), __end));
-        (1, 39)
+        (1, 40)
     }
     pub(crate) fn __reduce61<
         'input,
@@ -2877,13 +2901,13 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // TrailingComma<CardEntry> = CardEntry => ActionFn(97);
+        // TrailingComma<CardEntry> = CardEntry => ActionFn(99);
         let __sym0 = __pop_Variant1(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
-        let __nt = super::__action97::<>(program_information, span_maker, input, __sym0);
-        __symbols.push((__start, __Symbol::Variant26(__nt), __end));
-        (1, 40)
+        let __nt = super::__action99::<>(program_information, span_maker, input, __sym0);
+        __symbols.push((__start, __Symbol::Variant27(__nt), __end));
+        (1, 41)
     }
     pub(crate) fn __reduce62<
         'input,
@@ -2896,12 +2920,12 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // TrailingComma<CardEntry> =  => ActionFn(98);
+        // TrailingComma<CardEntry> =  => ActionFn(100);
         let __start = __lookahead_start.cloned().or_else(|| __symbols.last().map(|s| s.2.clone())).unwrap_or_default();
         let __end = __start.clone();
-        let __nt = super::__action98::<>(program_information, span_maker, input, &__start, &__end);
-        __symbols.push((__start, __Symbol::Variant26(__nt), __end));
-        (0, 40)
+        let __nt = super::__action100::<>(program_information, span_maker, input, &__start, &__end);
+        __symbols.push((__start, __Symbol::Variant27(__nt), __end));
+        (0, 41)
     }
     pub(crate) fn __reduce63<
         'input,
@@ -2914,15 +2938,15 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // TrailingComma<CardEntry> = (<CardEntry> ",")+, CardEntry => ActionFn(99);
+        // TrailingComma<CardEntry> = (<CardEntry> ",")+, CardEntry => ActionFn(101);
         assert!(__symbols.len() >= 2);
         let __sym1 = __pop_Variant1(__symbols);
         let __sym0 = __pop_Variant2(__symbols);
         let __start = __sym0.0;
         let __end = __sym1.2;
-        let __nt = super::__action99::<>(program_information, span_maker, input, __sym0, __sym1);
-        __symbols.push((__start, __Symbol::Variant26(__nt), __end));
-        (2, 40)
+        let __nt = super::__action101::<>(program_information, span_maker, input, __sym0, __sym1);
+        __symbols.push((__start, __Symbol::Variant27(__nt), __end));
+        (2, 41)
     }
     pub(crate) fn __reduce64<
         'input,
@@ -2935,13 +2959,13 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // TrailingComma<CardEntry> = (<CardEntry> ",")+ => ActionFn(100);
+        // TrailingComma<CardEntry> = (<CardEntry> ",")+ => ActionFn(102);
         let __sym0 = __pop_Variant2(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
-        let __nt = super::__action100::<>(program_information, span_maker, input, __sym0);
-        __symbols.push((__start, __Symbol::Variant26(__nt), __end));
-        (1, 40)
+        let __nt = super::__action102::<>(program_information, span_maker, input, __sym0);
+        __symbols.push((__start, __Symbol::Variant27(__nt), __end));
+        (1, 41)
     }
     pub(crate) fn __reduce65<
         'input,
@@ -2954,13 +2978,13 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // TrailingComma<DefinitionVariable> = DefinitionVariable => ActionFn(107);
+        // TrailingComma<DefinitionVariable> = DefinitionVariable => ActionFn(109);
         let __sym0 = __pop_Variant3(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
-        let __nt = super::__action107::<>(program_information, span_maker, input, __sym0);
-        __symbols.push((__start, __Symbol::Variant18(__nt), __end));
-        (1, 41)
+        let __nt = super::__action109::<>(program_information, span_maker, input, __sym0);
+        __symbols.push((__start, __Symbol::Variant19(__nt), __end));
+        (1, 42)
     }
     pub(crate) fn __reduce66<
         'input,
@@ -2973,12 +2997,12 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // TrailingComma<DefinitionVariable> =  => ActionFn(108);
+        // TrailingComma<DefinitionVariable> =  => ActionFn(110);
         let __start = __lookahead_start.cloned().or_else(|| __symbols.last().map(|s| s.2.clone())).unwrap_or_default();
         let __end = __start.clone();
-        let __nt = super::__action108::<>(program_information, span_maker, input, &__start, &__end);
-        __symbols.push((__start, __Symbol::Variant18(__nt), __end));
-        (0, 41)
+        let __nt = super::__action110::<>(program_information, span_maker, input, &__start, &__end);
+        __symbols.push((__start, __Symbol::Variant19(__nt), __end));
+        (0, 42)
     }
     pub(crate) fn __reduce67<
         'input,
@@ -2991,15 +3015,15 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // TrailingComma<DefinitionVariable> = (<DefinitionVariable> ",")+, DefinitionVariable => ActionFn(109);
+        // TrailingComma<DefinitionVariable> = (<DefinitionVariable> ",")+, DefinitionVariable => ActionFn(111);
         assert!(__symbols.len() >= 2);
         let __sym1 = __pop_Variant3(__symbols);
         let __sym0 = __pop_Variant4(__symbols);
         let __start = __sym0.0;
         let __end = __sym1.2;
-        let __nt = super::__action109::<>(program_information, span_maker, input, __sym0, __sym1);
-        __symbols.push((__start, __Symbol::Variant18(__nt), __end));
-        (2, 41)
+        let __nt = super::__action111::<>(program_information, span_maker, input, __sym0, __sym1);
+        __symbols.push((__start, __Symbol::Variant19(__nt), __end));
+        (2, 42)
     }
     pub(crate) fn __reduce68<
         'input,
@@ -3012,13 +3036,13 @@ mod __parse__Program {
         _: core::marker::PhantomData<(&'input ())>,
     ) -> (usize, usize)
     {
-        // TrailingComma<DefinitionVariable> = (<DefinitionVariable> ",")+ => ActionFn(110);
+        // TrailingComma<DefinitionVariable> = (<DefinitionVariable> ",")+ => ActionFn(112);
         let __sym0 = __pop_Variant4(__symbols);
         let __start = __sym0.0;
         let __end = __sym0.2;
-        let __nt = super::__action110::<>(program_information, span_maker, input, __sym0);
-        __symbols.push((__start, __Symbol::Variant18(__nt), __end));
-        (1, 41)
+        let __nt = super::__action112::<>(program_information, span_maker, input, __sym0);
+        __symbols.push((__start, __Symbol::Variant19(__nt), __end));
+        (1, 42)
     }
 }
 pub use self::__parse__Program::ProgramParser;
@@ -3185,12 +3209,12 @@ fn __action6<
     span_maker: &mut SpanMaker<'input>,
     input: &'input str,
     (_, count, _): (usize, SpannedNode<u64>, usize),
-    (_, index, _): (usize, SpannedNode<u64>, usize),
+    (_, card_name, _): (usize, SpannedNode<String>, usize),
     (_, points, _): (usize, core::option::Option<SpannedNode<u64>>, usize),
     (_, difficulty, _): (usize, core::option::Option<SpannedNode<(i64, i64)>>, usize),
 ) -> CardEntry
 {
-    CardEntry { index, count, points, difficulty }
+    CardEntry { card_name, count, points, difficulty }
 }
 
 #[allow(unused_variables)]
@@ -3299,10 +3323,10 @@ fn __action12<
     program_information: &mut ProgramInformation,
     span_maker: &mut SpanMaker<'input>,
     input: &'input str,
-    (_, __0, _): (usize, u64, usize),
-) -> u64
+    (_, __0, _): (usize, &'input str, usize),
+) -> String
 {
-    __0
+    __0.to_owned()
 }
 
 #[allow(unused_variables)]
@@ -3314,7 +3338,7 @@ fn __action13<
     span_maker: &mut SpanMaker<'input>,
     input: &'input str,
     (_, __0, _): (usize, SpannedNode<String>, usize),
-) -> Result<u64,__lalrpop_util::ParseError<usize,Token<'input>,DictionaryError>>
+) -> Result<String,__lalrpop_util::ParseError<usize,Token<'input>,DictionaryError>>
 {
     match program_information.get_variable(&__0) {
     Some(value) => Ok(value),
@@ -3344,26 +3368,9 @@ fn __action15<
     program_information: &mut ProgramInformation,
     span_maker: &mut SpanMaker<'input>,
     input: &'input str,
-    (_, __0, _): (usize, SpannedNode<String>, usize),
-) -> Result<i64,__lalrpop_util::ParseError<usize,Token<'input>,DictionaryError>>
-{
-    match program_information.get_variable(&__0) {
-      Some(value) => Ok(value as i64),
-      None => Err(ParseError::User { error: DictionaryError::UnknownVariable(__0) }),
-    }
-}
-
-#[allow(unused_variables)]
-#[allow(clippy::too_many_arguments)]
-fn __action16<
-    'input,
->(
-    program_information: &mut ProgramInformation,
-    span_maker: &mut SpanMaker<'input>,
-    input: &'input str,
     (_, name, _): (usize, SpannedNode<String>, usize),
     (_, _, _): (usize, &'input str, usize),
-    (_, value, _): (usize, SpannedNode<u64>, usize),
+    (_, value, _): (usize, SpannedNode<&'input str>, usize),
 ) -> DefinitionVariable
 {
     program_information.register_variable(name, value)
@@ -3371,7 +3378,7 @@ fn __action16<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action17<
+fn __action16<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -3386,7 +3393,7 @@ fn __action17<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action18<
+fn __action17<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -3400,7 +3407,7 @@ fn __action18<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action19<
+fn __action18<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -3414,7 +3421,7 @@ fn __action19<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action20<
+fn __action19<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -3428,7 +3435,7 @@ fn __action20<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action21<
+fn __action20<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -3438,6 +3445,20 @@ fn __action21<
 ) -> String
 {
     String::from(__0)
+}
+
+#[allow(unused_variables)]
+#[allow(clippy::too_many_arguments)]
+fn __action21<
+    'input,
+>(
+    program_information: &mut ProgramInformation,
+    span_maker: &mut SpanMaker<'input>,
+    input: &'input str,
+    (_, __0, _): (usize, &'input str, usize),
+) -> &'input str
+{
+    __0
 }
 
 #[allow(unused_variables)]
@@ -3462,30 +3483,16 @@ fn __action23<
     program_information: &mut ProgramInformation,
     span_maker: &mut SpanMaker<'input>,
     input: &'input str,
-    (_, __0, _): (usize, &'input str, usize),
-) -> &'input str
-{
-    __0
-}
-
-#[allow(unused_variables)]
-#[allow(clippy::too_many_arguments)]
-fn __action24<
-    'input,
->(
-    program_information: &mut ProgramInformation,
-    span_maker: &mut SpanMaker<'input>,
-    input: &'input str,
     (_, l, _): (usize, usize, usize),
-    (_, val, _): (usize, u64, usize),
+    (_, val, _): (usize, &'input str, usize),
     (_, r, _): (usize, usize, usize),
-) -> SpannedNode<u64>
+) -> SpannedNode<&'input str>
 {
     SpannedNode::new(val, span_maker.span(l, r, "spanned"))
 }
 
 #[allow(unused_variables)]
-fn __action25<
+fn __action24<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -3499,7 +3506,7 @@ fn __action25<
 }
 
 #[allow(unused_variables)]
-fn __action26<
+fn __action25<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -3514,7 +3521,7 @@ fn __action26<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action27<
+fn __action26<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -3530,7 +3537,7 @@ fn __action27<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action28<
+fn __action27<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -3547,7 +3554,7 @@ fn __action28<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action29<
+fn __action28<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -3561,7 +3568,7 @@ fn __action29<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action30<
+fn __action29<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -3576,7 +3583,7 @@ fn __action30<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action31<
+fn __action30<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -3590,7 +3597,7 @@ fn __action31<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action32<
+fn __action31<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -3601,6 +3608,22 @@ fn __action32<
 ) -> core::option::Option<SpannedNode<u64>>
 {
     None
+}
+
+#[allow(unused_variables)]
+#[allow(clippy::too_many_arguments)]
+fn __action32<
+    'input,
+>(
+    program_information: &mut ProgramInformation,
+    span_maker: &mut SpanMaker<'input>,
+    input: &'input str,
+    (_, l, _): (usize, usize, usize),
+    (_, val, _): (usize, String, usize),
+    (_, r, _): (usize, usize, usize),
+) -> SpannedNode<String>
+{
+    SpannedNode::new(val, span_maker.span(l, r, "spanned"))
 }
 
 #[allow(unused_variables)]
@@ -4395,7 +4418,7 @@ fn __action72<
 {
     let __start0 = __1.0;
     let __end0 = __4.2;
-    let __temp0 = __action28(
+    let __temp0 = __action27(
         program_information,
         span_maker,
         input,
@@ -4405,7 +4428,7 @@ fn __action72<
         __4,
     );
     let __temp0 = (__start0, __temp0, __end0);
-    __action27(
+    __action26(
         program_information,
         span_maker,
         input,
@@ -4432,7 +4455,7 @@ fn __action73<
 {
     let __start0 = __1.2;
     let __end0 = __2.0;
-    let __temp0 = __action26(
+    let __temp0 = __action25(
         program_information,
         span_maker,
         input,
@@ -4471,7 +4494,7 @@ fn __action74<
 {
     let __start0 = __1.2;
     let __end0 = __2.0;
-    let __temp0 = __action26(
+    let __temp0 = __action25(
         program_information,
         span_maker,
         input,
@@ -4511,7 +4534,7 @@ fn __action75<
 {
     let __start0 = __2.2;
     let __end0 = __3.0;
-    let __temp0 = __action26(
+    let __temp0 = __action25(
         program_information,
         span_maker,
         input,
@@ -4552,7 +4575,7 @@ fn __action76<
 {
     let __start0 = __1.2;
     let __end0 = __2.0;
-    let __temp0 = __action26(
+    let __temp0 = __action25(
         program_information,
         span_maker,
         input,
@@ -4592,7 +4615,7 @@ fn __action77<
 {
     let __start0 = __0.0;
     let __end0 = __0.0;
-    let __temp0 = __action26(
+    let __temp0 = __action25(
         program_information,
         span_maker,
         input,
@@ -4621,13 +4644,45 @@ fn __action78<
     program_information: &mut ProgramInformation,
     span_maker: &mut SpanMaker<'input>,
     input: &'input str,
+    __0: (usize, String, usize),
+    __1: (usize, usize, usize),
+) -> SpannedNode<String>
+{
+    let __start0 = __0.0;
+    let __end0 = __0.0;
+    let __temp0 = __action25(
+        program_information,
+        span_maker,
+        input,
+        &__start0,
+        &__end0,
+    );
+    let __temp0 = (__start0, __temp0, __end0);
+    __action32(
+        program_information,
+        span_maker,
+        input,
+        __temp0,
+        __0,
+        __1,
+    )
+}
+
+#[allow(unused_variables)]
+#[allow(clippy::too_many_arguments)]
+fn __action79<
+    'input,
+>(
+    program_information: &mut ProgramInformation,
+    span_maker: &mut SpanMaker<'input>,
+    input: &'input str,
     __0: (usize, Definition, usize),
     __1: (usize, usize, usize),
 ) -> SpannedNode<Definition>
 {
     let __start0 = __0.0;
     let __end0 = __0.0;
-    let __temp0 = __action26(
+    let __temp0 = __action25(
         program_information,
         span_maker,
         input,
@@ -4647,7 +4702,7 @@ fn __action78<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action79<
+fn __action80<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -4659,7 +4714,7 @@ fn __action79<
 {
     let __start0 = __0.0;
     let __end0 = __0.0;
-    let __temp0 = __action26(
+    let __temp0 = __action25(
         program_information,
         span_maker,
         input,
@@ -4679,7 +4734,7 @@ fn __action79<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action80<
+fn __action81<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -4691,7 +4746,7 @@ fn __action80<
 {
     let __start0 = __0.0;
     let __end0 = __0.0;
-    let __temp0 = __action26(
+    let __temp0 = __action25(
         program_information,
         span_maker,
         input,
@@ -4711,7 +4766,7 @@ fn __action80<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action81<
+fn __action82<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -4723,7 +4778,7 @@ fn __action81<
 {
     let __start0 = __0.0;
     let __end0 = __0.0;
-    let __temp0 = __action26(
+    let __temp0 = __action25(
         program_information,
         span_maker,
         input,
@@ -4732,38 +4787,6 @@ fn __action81<
     );
     let __temp0 = (__start0, __temp0, __end0);
     __action36(
-        program_information,
-        span_maker,
-        input,
-        __temp0,
-        __0,
-        __1,
-    )
-}
-
-#[allow(unused_variables)]
-#[allow(clippy::too_many_arguments)]
-fn __action82<
-    'input,
->(
-    program_information: &mut ProgramInformation,
-    span_maker: &mut SpanMaker<'input>,
-    input: &'input str,
-    __0: (usize, u64, usize),
-    __1: (usize, usize, usize),
-) -> SpannedNode<u64>
-{
-    let __start0 = __0.0;
-    let __end0 = __0.0;
-    let __temp0 = __action26(
-        program_information,
-        span_maker,
-        input,
-        &__start0,
-        &__end0,
-    );
-    let __temp0 = (__start0, __temp0, __end0);
-    __action24(
         program_information,
         span_maker,
         input,
@@ -4787,7 +4810,7 @@ fn __action83<
 {
     let __start0 = __0.0;
     let __end0 = __0.0;
-    let __temp0 = __action26(
+    let __temp0 = __action25(
         program_information,
         span_maker,
         input,
@@ -4813,13 +4836,45 @@ fn __action84<
     program_information: &mut ProgramInformation,
     span_maker: &mut SpanMaker<'input>,
     input: &'input str,
+    __0: (usize, &'input str, usize),
+    __1: (usize, usize, usize),
+) -> SpannedNode<&'input str>
+{
+    let __start0 = __0.0;
+    let __end0 = __0.0;
+    let __temp0 = __action25(
+        program_information,
+        span_maker,
+        input,
+        &__start0,
+        &__end0,
+    );
+    let __temp0 = (__start0, __temp0, __end0);
+    __action23(
+        program_information,
+        span_maker,
+        input,
+        __temp0,
+        __0,
+        __1,
+    )
+}
+
+#[allow(unused_variables)]
+#[allow(clippy::too_many_arguments)]
+fn __action85<
+    'input,
+>(
+    program_information: &mut ProgramInformation,
+    span_maker: &mut SpanMaker<'input>,
+    input: &'input str,
     __0: (usize, Vec<CardEntry>, usize),
     __1: (usize, usize, usize),
 ) -> SpannedNode<Vec<CardEntry>>
 {
     let __start0 = __0.0;
     let __end0 = __0.0;
-    let __temp0 = __action26(
+    let __temp0 = __action25(
         program_information,
         span_maker,
         input,
@@ -4839,7 +4894,7 @@ fn __action84<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action85<
+fn __action86<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -4853,7 +4908,7 @@ fn __action85<
 {
     let __start0 = __2.2;
     let __end0 = __3.0;
-    let __temp0 = __action25(
+    let __temp0 = __action24(
         program_information,
         span_maker,
         input,
@@ -4875,7 +4930,7 @@ fn __action85<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action86<
+fn __action87<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -4890,7 +4945,7 @@ fn __action86<
 {
     let __start0 = __2.2;
     let __end0 = __3.0;
-    let __temp0 = __action25(
+    let __temp0 = __action24(
         program_information,
         span_maker,
         input,
@@ -4913,7 +4968,7 @@ fn __action86<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action87<
+fn __action88<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -4928,7 +4983,7 @@ fn __action87<
 {
     let __start0 = __3.2;
     let __end0 = __4.0;
-    let __temp0 = __action25(
+    let __temp0 = __action24(
         program_information,
         span_maker,
         input,
@@ -4951,7 +5006,7 @@ fn __action87<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action88<
+fn __action89<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -4967,7 +5022,7 @@ fn __action88<
 {
     let __start0 = __4.2;
     let __end0 = __5.0;
-    let __temp0 = __action25(
+    let __temp0 = __action24(
         program_information,
         span_maker,
         input,
@@ -4991,7 +5046,7 @@ fn __action88<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action89<
+fn __action90<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -5005,7 +5060,7 @@ fn __action89<
 {
     let __start0 = __3.2;
     let __end0 = __3.2;
-    let __temp0 = __action25(
+    let __temp0 = __action24(
         program_information,
         span_maker,
         input,
@@ -5027,18 +5082,18 @@ fn __action89<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action90<
+fn __action91<
     'input,
 >(
     program_information: &mut ProgramInformation,
     span_maker: &mut SpanMaker<'input>,
     input: &'input str,
-    __0: (usize, Definition, usize),
-) -> SpannedNode<Definition>
+    __0: (usize, String, usize),
+) -> SpannedNode<String>
 {
     let __start0 = __0.2;
     let __end0 = __0.2;
-    let __temp0 = __action25(
+    let __temp0 = __action24(
         program_information,
         span_maker,
         input,
@@ -5057,18 +5112,18 @@ fn __action90<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action91<
+fn __action92<
     'input,
 >(
     program_information: &mut ProgramInformation,
     span_maker: &mut SpanMaker<'input>,
     input: &'input str,
-    __0: (usize, DefinitionFaction, usize),
-) -> SpannedNode<DefinitionFaction>
+    __0: (usize, Definition, usize),
+) -> SpannedNode<Definition>
 {
     let __start0 = __0.2;
     let __end0 = __0.2;
-    let __temp0 = __action25(
+    let __temp0 = __action24(
         program_information,
         span_maker,
         input,
@@ -5087,18 +5142,18 @@ fn __action91<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action92<
+fn __action93<
     'input,
 >(
     program_information: &mut ProgramInformation,
     span_maker: &mut SpanMaker<'input>,
     input: &'input str,
-    __0: (usize, Vec<DefinitionVariable>, usize),
-) -> SpannedNode<Vec<DefinitionVariable>>
+    __0: (usize, DefinitionFaction, usize),
+) -> SpannedNode<DefinitionFaction>
 {
     let __start0 = __0.2;
     let __end0 = __0.2;
-    let __temp0 = __action25(
+    let __temp0 = __action24(
         program_information,
         span_maker,
         input,
@@ -5117,18 +5172,18 @@ fn __action92<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action93<
+fn __action94<
     'input,
 >(
     program_information: &mut ProgramInformation,
     span_maker: &mut SpanMaker<'input>,
     input: &'input str,
-    __0: (usize, String, usize),
-) -> SpannedNode<String>
+    __0: (usize, Vec<DefinitionVariable>, usize),
+) -> SpannedNode<Vec<DefinitionVariable>>
 {
     let __start0 = __0.2;
     let __end0 = __0.2;
-    let __temp0 = __action25(
+    let __temp0 = __action24(
         program_information,
         span_maker,
         input,
@@ -5147,18 +5202,18 @@ fn __action93<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action94<
+fn __action95<
     'input,
 >(
     program_information: &mut ProgramInformation,
     span_maker: &mut SpanMaker<'input>,
     input: &'input str,
-    __0: (usize, u64, usize),
-) -> SpannedNode<u64>
+    __0: (usize, String, usize),
+) -> SpannedNode<String>
 {
     let __start0 = __0.2;
     let __end0 = __0.2;
-    let __temp0 = __action25(
+    let __temp0 = __action24(
         program_information,
         span_maker,
         input,
@@ -5177,7 +5232,7 @@ fn __action94<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action95<
+fn __action96<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -5188,7 +5243,7 @@ fn __action95<
 {
     let __start0 = __0.2;
     let __end0 = __0.2;
-    let __temp0 = __action25(
+    let __temp0 = __action24(
         program_information,
         span_maker,
         input,
@@ -5207,18 +5262,18 @@ fn __action95<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action96<
+fn __action97<
     'input,
 >(
     program_information: &mut ProgramInformation,
     span_maker: &mut SpanMaker<'input>,
     input: &'input str,
-    __0: (usize, Vec<CardEntry>, usize),
-) -> SpannedNode<Vec<CardEntry>>
+    __0: (usize, &'input str, usize),
+) -> SpannedNode<&'input str>
 {
     let __start0 = __0.2;
     let __end0 = __0.2;
-    let __temp0 = __action25(
+    let __temp0 = __action24(
         program_information,
         span_maker,
         input,
@@ -5237,7 +5292,37 @@ fn __action96<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action97<
+fn __action98<
+    'input,
+>(
+    program_information: &mut ProgramInformation,
+    span_maker: &mut SpanMaker<'input>,
+    input: &'input str,
+    __0: (usize, Vec<CardEntry>, usize),
+) -> SpannedNode<Vec<CardEntry>>
+{
+    let __start0 = __0.2;
+    let __end0 = __0.2;
+    let __temp0 = __action24(
+        program_information,
+        span_maker,
+        input,
+        &__start0,
+        &__end0,
+    );
+    let __temp0 = (__start0, __temp0, __end0);
+    __action85(
+        program_information,
+        span_maker,
+        input,
+        __0,
+        __temp0,
+    )
+}
+
+#[allow(unused_variables)]
+#[allow(clippy::too_many_arguments)]
+fn __action99<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -5265,7 +5350,7 @@ fn __action97<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action98<
+fn __action100<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -5295,7 +5380,7 @@ fn __action98<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action99<
+fn __action101<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -5325,7 +5410,7 @@ fn __action99<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action100<
+fn __action102<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -5355,74 +5440,6 @@ fn __action100<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action101<
-    'input,
->(
-    program_information: &mut ProgramInformation,
-    span_maker: &mut SpanMaker<'input>,
-    input: &'input str,
-    __0: (usize, SpannedNode<u64>, usize),
-    __1: (usize, SpannedNode<u64>, usize),
-    __2: (usize, core::option::Option<SpannedNode<u64>>, usize),
-    __3: (usize, SpannedNode<(i64, i64)>, usize),
-) -> CardEntry
-{
-    let __start0 = __3.0;
-    let __end0 = __3.2;
-    let __temp0 = __action29(
-        program_information,
-        span_maker,
-        input,
-        __3,
-    );
-    let __temp0 = (__start0, __temp0, __end0);
-    __action6(
-        program_information,
-        span_maker,
-        input,
-        __0,
-        __1,
-        __2,
-        __temp0,
-    )
-}
-
-#[allow(unused_variables)]
-#[allow(clippy::too_many_arguments)]
-fn __action102<
-    'input,
->(
-    program_information: &mut ProgramInformation,
-    span_maker: &mut SpanMaker<'input>,
-    input: &'input str,
-    __0: (usize, SpannedNode<u64>, usize),
-    __1: (usize, SpannedNode<u64>, usize),
-    __2: (usize, core::option::Option<SpannedNode<u64>>, usize),
-) -> CardEntry
-{
-    let __start0 = __2.2;
-    let __end0 = __2.2;
-    let __temp0 = __action30(
-        program_information,
-        span_maker,
-        input,
-        &__start0,
-        &__end0,
-    );
-    let __temp0 = (__start0, __temp0, __end0);
-    __action6(
-        program_information,
-        span_maker,
-        input,
-        __0,
-        __1,
-        __2,
-        __temp0,
-    )
-}
-
-#[allow(unused_variables)]
-#[allow(clippy::too_many_arguments)]
 fn __action103<
     'input,
 >(
@@ -5430,28 +5447,28 @@ fn __action103<
     span_maker: &mut SpanMaker<'input>,
     input: &'input str,
     __0: (usize, SpannedNode<u64>, usize),
-    __1: (usize, SpannedNode<u64>, usize),
-    __2: (usize, SpannedNode<u64>, usize),
+    __1: (usize, SpannedNode<String>, usize),
+    __2: (usize, core::option::Option<SpannedNode<u64>>, usize),
     __3: (usize, SpannedNode<(i64, i64)>, usize),
 ) -> CardEntry
 {
-    let __start0 = __2.0;
-    let __end0 = __2.2;
-    let __temp0 = __action31(
+    let __start0 = __3.0;
+    let __end0 = __3.2;
+    let __temp0 = __action28(
         program_information,
         span_maker,
         input,
-        __2,
+        __3,
     );
     let __temp0 = (__start0, __temp0, __end0);
-    __action101(
+    __action6(
         program_information,
         span_maker,
         input,
         __0,
         __1,
+        __2,
         __temp0,
-        __3,
     )
 }
 
@@ -5464,13 +5481,13 @@ fn __action104<
     span_maker: &mut SpanMaker<'input>,
     input: &'input str,
     __0: (usize, SpannedNode<u64>, usize),
-    __1: (usize, SpannedNode<u64>, usize),
-    __2: (usize, SpannedNode<(i64, i64)>, usize),
+    __1: (usize, SpannedNode<String>, usize),
+    __2: (usize, core::option::Option<SpannedNode<u64>>, usize),
 ) -> CardEntry
 {
-    let __start0 = __1.2;
-    let __end0 = __2.0;
-    let __temp0 = __action32(
+    let __start0 = __2.2;
+    let __end0 = __2.2;
+    let __temp0 = __action29(
         program_information,
         span_maker,
         input,
@@ -5478,14 +5495,14 @@ fn __action104<
         &__end0,
     );
     let __temp0 = (__start0, __temp0, __end0);
-    __action101(
+    __action6(
         program_information,
         span_maker,
         input,
         __0,
         __1,
-        __temp0,
         __2,
+        __temp0,
     )
 }
 
@@ -5498,26 +5515,28 @@ fn __action105<
     span_maker: &mut SpanMaker<'input>,
     input: &'input str,
     __0: (usize, SpannedNode<u64>, usize),
-    __1: (usize, SpannedNode<u64>, usize),
+    __1: (usize, SpannedNode<String>, usize),
     __2: (usize, SpannedNode<u64>, usize),
+    __3: (usize, SpannedNode<(i64, i64)>, usize),
 ) -> CardEntry
 {
     let __start0 = __2.0;
     let __end0 = __2.2;
-    let __temp0 = __action31(
+    let __temp0 = __action30(
         program_information,
         span_maker,
         input,
         __2,
     );
     let __temp0 = (__start0, __temp0, __end0);
-    __action102(
+    __action103(
         program_information,
         span_maker,
         input,
         __0,
         __1,
         __temp0,
+        __3,
     )
 }
 
@@ -5530,12 +5549,13 @@ fn __action106<
     span_maker: &mut SpanMaker<'input>,
     input: &'input str,
     __0: (usize, SpannedNode<u64>, usize),
-    __1: (usize, SpannedNode<u64>, usize),
+    __1: (usize, SpannedNode<String>, usize),
+    __2: (usize, SpannedNode<(i64, i64)>, usize),
 ) -> CardEntry
 {
     let __start0 = __1.2;
-    let __end0 = __1.2;
-    let __temp0 = __action32(
+    let __end0 = __2.0;
+    let __temp0 = __action31(
         program_information,
         span_maker,
         input,
@@ -5543,7 +5563,40 @@ fn __action106<
         &__end0,
     );
     let __temp0 = (__start0, __temp0, __end0);
-    __action102(
+    __action103(
+        program_information,
+        span_maker,
+        input,
+        __0,
+        __1,
+        __temp0,
+        __2,
+    )
+}
+
+#[allow(unused_variables)]
+#[allow(clippy::too_many_arguments)]
+fn __action107<
+    'input,
+>(
+    program_information: &mut ProgramInformation,
+    span_maker: &mut SpanMaker<'input>,
+    input: &'input str,
+    __0: (usize, SpannedNode<u64>, usize),
+    __1: (usize, SpannedNode<String>, usize),
+    __2: (usize, SpannedNode<u64>, usize),
+) -> CardEntry
+{
+    let __start0 = __2.0;
+    let __end0 = __2.2;
+    let __temp0 = __action30(
+        program_information,
+        span_maker,
+        input,
+        __2,
+    );
+    let __temp0 = (__start0, __temp0, __end0);
+    __action104(
         program_information,
         span_maker,
         input,
@@ -5555,7 +5608,39 @@ fn __action106<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action107<
+fn __action108<
+    'input,
+>(
+    program_information: &mut ProgramInformation,
+    span_maker: &mut SpanMaker<'input>,
+    input: &'input str,
+    __0: (usize, SpannedNode<u64>, usize),
+    __1: (usize, SpannedNode<String>, usize),
+) -> CardEntry
+{
+    let __start0 = __1.2;
+    let __end0 = __1.2;
+    let __temp0 = __action31(
+        program_information,
+        span_maker,
+        input,
+        &__start0,
+        &__end0,
+    );
+    let __temp0 = (__start0, __temp0, __end0);
+    __action104(
+        program_information,
+        span_maker,
+        input,
+        __0,
+        __1,
+        __temp0,
+    )
+}
+
+#[allow(unused_variables)]
+#[allow(clippy::too_many_arguments)]
+fn __action109<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -5583,7 +5668,7 @@ fn __action107<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action108<
+fn __action110<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -5613,7 +5698,7 @@ fn __action108<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action109<
+fn __action111<
     'input,
 >(
     program_information: &mut ProgramInformation,
@@ -5643,7 +5728,7 @@ fn __action109<
 
 #[allow(unused_variables)]
 #[allow(clippy::too_many_arguments)]
-fn __action110<
+fn __action112<
     'input,
 >(
     program_information: &mut ProgramInformation,

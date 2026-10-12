@@ -1,12 +1,11 @@
 use std::fmt::Display;
 
-use crate::ast::*;
 use crate::codegen;
 use crate::Spanned;
 
 #[derive(Debug)]
 pub struct CardEntry {
-  pub index: Spanned<u64>,
+  pub card_name: Spanned<String>,
   pub count: Spanned<u64>,
   pub points: Option<Spanned<u64>>,
   pub difficulty: Option<Spanned<(i64, i64)>>,
@@ -14,7 +13,7 @@ pub struct CardEntry {
 
 impl Display for CardEntry {
   fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
-    let index = &self.index;
+    let card_name = self.card_name.inner_str().trim_matches('"');
     let count = self.count.inner();
     let points = &self
       .points
@@ -29,7 +28,7 @@ impl Display for CardEntry {
 
     for i in 0..count {
       codegen::indent(f, 3)?;
-      writeln!(f, "output.PushBack(GA_CardEntry({index}, 1, 1, 1, GA_DeckPoints({points}), GA_MatchDifficultyRequirement({difficulty_above},{difficulty_below}))); // {i}")?;
+      writeln!(f, "output.PushBack(GA_CardEntry('{card_name}', 1, 1, 1, GA_DeckPoints({points}), GA_MatchDifficultyRequirement({difficulty_above},{difficulty_below}))); // {i}")?;
     }
 
     Ok(())

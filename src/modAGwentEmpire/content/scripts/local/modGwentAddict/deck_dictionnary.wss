@@ -14,7 +14,7 @@ abstract class GA_CardsDictionary {
   public function generateDeck(match: GA_GeneralDataCurrentMatch): SDeckDefinition {
     var deck_identifier: GA_DeckIdentifier = match.identifier;
     var seed: float = GA_identifierToInt(deck_identifier.value) as float;
-    var rng: RandomNumberGenerator = this.rng(seed);
+    var rng: AGE_RandomNumberGenerator = this.rng(seed);
     var difficulty: GA_MatchDifficulty = this.getDifficultyFromSeed(rng);
     var points: GA_DeckPoints = this.getPointsFromSeed(rng);
 
@@ -33,7 +33,7 @@ abstract class GA_CardsDictionary {
     return new GA_VanillaRulesetGenerator in this;
   }
 
-  function rules(rng: RandomNumberGenerator): GA_FactionCardDictionary {
+  function rules(rng: AGE_RandomNumberGenerator): GA_FactionCardDictionary {
     var faction: GA_VanillaFactionsIndex = this.getFactionFromSeed(rng);
     var generator: GA_BaseRulesetGenerator = this.getRulesetGenerator();
     var rules: GA_FactionCardDictionary;
@@ -63,10 +63,10 @@ abstract class GA_CardsDictionary {
 
   //////////////////////////////////////////////////////////////////////////////
 
-  function rng(seed: float): RandomNumberGenerator {
-    var rng: RandomNumberGenerator;
+  function rng(seed: float): AGE_RandomNumberGenerator {
+    var rng: AGE_RandomNumberGenerator;
 
-    rng = (new RandomNumberGenerator in thePlayer)
+    rng = (new AGE_RandomNumberGenerator in thePlayer)
       .setSeed(seed as int)
       .useSeed(true);
 
@@ -75,19 +75,19 @@ abstract class GA_CardsDictionary {
 
   //////////////////////////////////////////////////////////////////////////////
 
-  public function getDifficultyFromSeed(rng: RandomNumberGenerator): GA_MatchDifficulty {
+  public function getDifficultyFromSeed(rng: AGE_RandomNumberGenerator): GA_MatchDifficulty {
     return GA_MatchDifficulty(
       GA_rngRolls(GA_CONSTANTS_ENUM_DIFFCULTY_FROM_SEED_ROLL, rng, 10000, 0) as int
     );
   }
 
-  public function getPointsFromSeed(rng: RandomNumberGenerator): GA_DeckPoints {
+  public function getPointsFromSeed(rng: AGE_RandomNumberGenerator): GA_DeckPoints {
     return GA_DeckPoints(
       GA_rngRolls(GA_CONSTANTS_ENUM_POINTS_FROM_SEED_ROLL, rng, 100, 10) as int
     );
   }
 
-  public function getFactionFromSeed(rng: RandomNumberGenerator): GA_VanillaFactionsIndex {
+  public function getFactionFromSeed(rng: AGE_RandomNumberGenerator): GA_VanillaFactionsIndex {
     var max: int = GA_VFI_Max as int;
     var roll: int = rng.nextRange(max as float, 0) as int;
     
@@ -132,12 +132,12 @@ abstract class GA_CardsDictionary {
 
   //////////////////////////////////////////////////////////////////////////////
 
-  function generateDeckFromRules(rng: RandomNumberGenerator, difficulty: GA_MatchDifficulty, points: GA_DeckPoints, rules: GA_FactionCardDictionary): SDeckDefinition {
+  function generateDeckFromRules(rng: AGE_RandomNumberGenerator, difficulty: GA_MatchDifficulty, points: GA_DeckPoints, rules: GA_FactionCardDictionary): SDeckDefinition {
     var deck: SDeckDefinition;
 
     var leader: GA_CardEntry = this.generateDeckLeaderFromRules(rng, difficulty, points, rules);
     points.value -= leader.cost.value;
-    deck.leaderIndex = leader.index;
+    deck.leaderCard = leader.card_name;
 
     var unit: GA_CardEntry;
     while (true) {
@@ -145,16 +145,18 @@ abstract class GA_CardsDictionary {
         break;
       }
 
-      deck.cardIndices.PushBack(unit.index);
+      deck.cards.PushBack(unit.card_name);
       points.value -= unit.cost.value;
+      
+      GALOG("generateDeckFromRules(), adding card name = " + unit.card_name);
     }
 
-    GALOG("generateDeckFromRules(), deck.cardIndices.Size() = " + deck.cardIndices.Size());
+    GALOG("generateDeckFromRules(), deck.cards.Size() = " + deck.cards.Size());
 
     return deck;
   }
 
-  function generateDeckLeaderFromRules(rng: RandomNumberGenerator, difficulty: GA_MatchDifficulty, points: GA_DeckPoints, rules: GA_FactionCardDictionary): GA_CardEntry {
+  function generateDeckLeaderFromRules(rng: AGE_RandomNumberGenerator, difficulty: GA_MatchDifficulty, points: GA_DeckPoints, rules: GA_FactionCardDictionary): GA_CardEntry {
     var entries: array<GA_CardEntry> = this.getAvailableCardEntriesForDeckPoints(
       this.getAvailableCardEntriesForDifficulty(rules.leader_cards, difficulty),
       points
@@ -171,7 +173,7 @@ abstract class GA_CardsDictionary {
     return entries[index];
   }
 
-  function generateDeckUnitFromRules(rng: RandomNumberGenerator, difficulty: GA_MatchDifficulty, points: GA_DeckPoints, rules: GA_FactionCardDictionary, out unit: GA_CardEntry): bool {
+  function generateDeckUnitFromRules(rng: AGE_RandomNumberGenerator, difficulty: GA_MatchDifficulty, points: GA_DeckPoints, rules: GA_FactionCardDictionary, out unit: GA_CardEntry): bool {
     var entries: array<GA_CardEntry> = this.getAvailableCardEntriesForDeckPoints(
       this.getAvailableCardEntriesForDifficulty(rules.unit_cards, difficulty),
       points

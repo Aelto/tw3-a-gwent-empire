@@ -13,9 +13,9 @@ struct GA_FactionCardDictionary {
  */
 struct GA_CardEntry {
   /**
-   * The index for the card
+   * The name for the card
    */
-  var index: int;
+  var card_name: name;
 
   /**
    * The chance for this card to be picked by the generator,

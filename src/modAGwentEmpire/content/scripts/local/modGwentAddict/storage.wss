@@ -158,7 +158,8 @@ state Playing in GA_Storage {
     gwintManager.testMatch = true;
 
     if (!GA_isPlayerBusy()) {
-      thePlayer.OnGwintGameRequested('AGwentEmpireCustomDeck', GwintFaction_Neutral);
+      var additional_cards: array<name>;
+      thePlayer.OnGwintGameRequested('AGwentEmpireCustomDeck', GwintFaction_Neutral, additional_cards);
     }
   }
 }

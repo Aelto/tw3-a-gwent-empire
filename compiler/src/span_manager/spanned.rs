@@ -19,6 +19,12 @@ impl<T> Spanned<T> {
   }
 }
 
+impl Spanned<String> {
+  pub fn inner_str(&self) -> &str {
+    &self.value
+  }
+}
+
 impl<T> Deref for Spanned<T> {
   type Target = T;
 
